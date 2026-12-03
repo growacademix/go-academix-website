@@ -3,7 +3,7 @@ import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
-import logo from "@/assets/logo-goacademix-official.png.asset.json";
+import logo from "@/assets/go-academix-stacked-color.png.asset.json";
 
 const navLinks = [
   { to: "/", label: "Home" },
