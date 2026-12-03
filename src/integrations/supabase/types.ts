@@ -22,6 +22,7 @@ export type Database = {
           message: string | null
           school: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -47,6 +48,7 @@ export type Database = {
           school: string | null
           source: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
