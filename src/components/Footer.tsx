@@ -15,9 +15,15 @@ export const Footer = () => {
             © {new Date().getFullYear()} GO ACADEMIX. Transforming healthcare education.
           </p>
 
-          <div className="flex items-center gap-6 text-sm text-muted-foreground">
+          <div className="flex flex-wrap justify-center items-center gap-6 text-sm text-muted-foreground">
             <Link to="/blog" className="hover:text-foreground transition-colors">
               Blog
+            </Link>
+            <Link to="/privacy" className="hover:text-foreground transition-colors">
+              Privacy
+            </Link>
+            <Link to="/terms" className="hover:text-foreground transition-colors">
+              Terms
             </Link>
             <a href="#" className="hover:text-foreground transition-colors">
               Contact
