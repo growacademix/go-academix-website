@@ -4,13 +4,18 @@ import type { Plugin } from "vite";
 
 const SITE = "https://goacademix.com";
 
+// Application pages belong on app.goacademix.com, never in this site's sitemap.
+export function isMarketingPath(route: string) {
+  return route.startsWith("/") && route !== "/login" && !route.startsWith("/login/") && route !== "/s" && !route.startsWith("/s/") && !route.includes(":") && !route.includes("*");
+}
+
 // Regenerates public/sitemap.xml from the routes in src/App.tsx and the posts in src/data/blogPosts.ts.
 export function generateSitemap(root: string) {
   const app = fs.readFileSync(path.join(root, "src/App.tsx"), "utf8");
   const posts = fs.readFileSync(path.join(root, "src/data/blogPosts.ts"), "utf8");
   const routes = [...app.matchAll(/<Route\s+path="([^"]+)"/g)]
     .map((m) => m[1])
-    .filter((p) => p !== "*" && !p.includes(":"));
+    .filter(isMarketingPath);
   const entries: string[] = routes.map((p) => {
     const pri = p === "/" ? "1.0" : p === "/blog" ? "0.9" : "0.7";
     return `  <url>\n    <loc>${SITE}${p}</loc>\n    <changefreq>weekly</changefreq>\n    <priority>${pri}</priority>\n  </url>`;

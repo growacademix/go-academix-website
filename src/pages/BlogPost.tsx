@@ -1,6 +1,7 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { Link, useParams, Navigate } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
+import NotFound from "./NotFound";
 import { Helmet } from "react-helmet-async";
 import { getPostBySlug, blogPosts } from "@/data/blogPosts";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -66,7 +67,7 @@ const BlogPost = () => {
   const { slug } = useParams();
   const post = slug ? getPostBySlug(slug) : undefined;
 
-  if (!post) return <Navigate to="/blog" replace />;
+  if (!post) return <NotFound />;
 
   const url = `/blog/${post.slug}`;
   const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2);
