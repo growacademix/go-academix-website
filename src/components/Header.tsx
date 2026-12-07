@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
 import logo from "@/assets/go-academix-stacked-color.png.asset.json";
+import { APP_LOGIN_URL } from "@/lib/appUrls";
 
 const navLinks = [
   { to: "/", label: "Home" },
@@ -38,7 +39,7 @@ export const Header = () => {
               <Link to="/book-demo">Book a Demo</Link>
             </Button>
             <Button asChild variant="outline" size="default" className="rounded-full">
-              <a href="https://app.goacademix.com/login">Login</a>
+              <a href={APP_LOGIN_URL}>Login</a>
             </Button>
           </div>
 
@@ -48,7 +49,7 @@ export const Header = () => {
               <Link to="/book-demo">Book a Demo</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-full">
-              <a href="https://app.goacademix.com/login">Login</a>
+              <a href={APP_LOGIN_URL}>Login</a>
             </Button>
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
@@ -90,7 +91,7 @@ export const Header = () => {
                       className="w-full rounded-full"
                       onClick={() => setOpen(false)}
                     >
-                      <a href="https://app.goacademix.com/login">Login</a>
+                      <a href={APP_LOGIN_URL}>Login</a>
                     </Button>
                     <Button
                       asChild
