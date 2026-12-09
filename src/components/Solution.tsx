@@ -8,10 +8,12 @@ import enrollmentsShot from "@/assets/new-app-enrollments.png.asset.json";
 import paymentsShot from "@/assets/new-app-payments.png.asset.json";
 import classesShot from "@/assets/new-app-classes.png.asset.json";
 import formsShot from "@/assets/new-app-registration-forms.png.asset.json";
+import enrollmentPageShot from "@/assets/brightpath-enrollment-page.png.asset.json";
 
 const shots = [
   { src: studentsShot.url, title: "Student Directory", caption: "Every student, their course, payment status, and contact info at a glance." },
   { src: enrollmentsShot.url, title: "Enrollment & Registration", caption: "Your branded catalog page where students self-enroll and pay online." },
+  { src: enrollmentPageShot.url, title: "Branded Enrollment Page", caption: "The public page students see: browse programs, pick a cohort, and pay online." },
   { src: paymentsShot.url, title: "Payments, Financing & Sponsors", caption: "Tuition, deposits, balances, loan options via Fortify Education, and sponsor billing in one place." },
   { src: classesShot.url, title: "Classes", caption: "Every class, its dates, teacher and open seats in one list." },
   { src: formsShot.url, title: "Registration Forms", caption: "Build a registration form once and reuse it across classes." },
