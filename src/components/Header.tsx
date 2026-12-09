@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Link } from "react-router-dom";
 import logo from "@/assets/go-academix-stacked-color.png.asset.json";
+import logoWide from "@/assets/go-academix-horizontal-color.png.asset.json";
 import { APP_LOGIN_URL } from "@/lib/appUrls";
 
 const navLinks = [
@@ -18,10 +19,15 @@ export const Header = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border">
-      <div className="container mx-auto px-6 py-4">
+      <div className="container mx-auto px-6 py-4 sm:py-6">
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3">
-            <img src={logo.url} alt="GO ACADEMIX" className="h-16 w-auto" />
+            <img
+              src={logoWide.url}
+              alt="GO ACADEMIX"
+              className="hidden h-12 w-auto sm:block"
+            />
+            <img src={logo.url} alt="GO ACADEMIX" className="h-16 w-auto sm:hidden" />
           </Link>
 
           {/* Desktop nav */}
@@ -69,7 +75,7 @@ export const Header = () => {
                     onClick={() => setOpen(false)}
                     className="flex items-center gap-3 pb-6 border-b border-border"
                   >
-                    <img src={logo.url} alt="GO ACADEMIX" className="h-12 w-auto" />
+                    <img src={logoWide.url} alt="GO ACADEMIX" className="h-9 w-auto" />
                   </Link>
                   <nav className="flex flex-col gap-1 py-6">
                     {navLinks.map((link) => (
