@@ -3,10 +3,6 @@ import { Button } from "@/components/ui/button";
 import { Calendar, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
-import shot1 from "@/assets/shot-11.45.17_am.png.asset.json";
-import shot4 from "@/assets/shot-11.52.40_am.png.asset.json";
-import shot6 from "@/assets/shot-11.51.49_am.png.asset.json";
-import shot7 from "@/assets/shot-12.01.33_pm.png.asset.json";
 import studentsShot from "@/assets/new-app-students.png.asset.json";
 import enrollmentsShot from "@/assets/new-app-enrollments.png.asset.json";
 import paymentsShot from "@/assets/new-app-payments.png.asset.json";
@@ -19,10 +15,6 @@ const shots = [
   { src: paymentsShot.url, title: "Payments, Financing & Sponsors", caption: "Tuition, deposits, balances, loan options via Fortify Education, and sponsor billing in one place." },
   { src: classesShot.url, title: "Classes", caption: "Every class, its dates, teacher and open seats in one list." },
   { src: formsShot.url, title: "Registration Forms", caption: "Build a registration form once and reuse it across classes." },
-  { src: shot1.url, title: "Owner Dashboard", caption: "One view of enrollment, revenue, and completion. No exports required." },
-  { src: shot4.url, title: "Learning, Attendance & Grades", caption: "Program details, schedule, modules, grades, and attendance inside one course view." },
-  { src: shot7.url, title: "Certificates & Student Portal", caption: "Students see their courses, schedule, grades, certificates, and payments." },
-  { src: shot6.url, title: "Team Access", caption: "Bring owners, admins, and instructors into your school with role-based invites." },
 ];
 
 export const Solution = () => {
