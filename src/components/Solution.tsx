@@ -9,6 +9,10 @@ import paymentsShot from "@/assets/new-app-payments.png.asset.json";
 import classesShot from "@/assets/new-app-classes.png.asset.json";
 import formsShot from "@/assets/new-app-registration-forms.png.asset.json";
 import enrollmentPageShot from "@/assets/brightpath-enrollment-page.png.asset.json";
+import ownerDashboardShot from "@/assets/new-app-owner-dashboard.png.asset.json";
+import classCalendarShot from "@/assets/new-app-class-calendar.png.asset.json";
+import learningContentShot from "@/assets/new-app-learning-content.png.asset.json";
+import studentPortalShot from "@/assets/new-app-student-portal.png.asset.json";
 
 const shots = [
   { src: studentsShot.url, title: "Student Directory", caption: "Every student, their course, payment status, and contact info at a glance." },
@@ -17,6 +21,10 @@ const shots = [
   { src: paymentsShot.url, title: "Payments, Financing & Sponsors", caption: "Tuition, deposits, balances, loan options via Fortify Education, and sponsor billing in one place." },
   { src: classesShot.url, title: "Classes", caption: "Every class, its dates, teacher and open seats in one list." },
   { src: formsShot.url, title: "Registration Forms", caption: "Build a registration form once and reuse it across classes." },
+  { src: ownerDashboardShot.url, title: "Owner Dashboard", caption: "See what needs attention today: payments, applications, documents and completions." },
+  { src: classCalendarShot.url, title: "Class Calendar", caption: "Every class session across the month, filterable by teacher and class." },
+  { src: learningContentShot.url, title: "Learning Content", caption: "Build coursework week by week with pages, videos, quizzes and skills logs." },
+  { src: studentPortalShot.url, title: "Student Portal", caption: "Students see their balance, documents, progress and upcoming schedule in one place." },
 ];
 
 export const Solution = () => {
