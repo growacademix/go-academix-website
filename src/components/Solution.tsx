@@ -4,18 +4,22 @@ import { Calendar, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import shot1 from "@/assets/shot-11.45.17_am.png.asset.json";
-import shot2 from "@/assets/shot-11.50.58_am.png.asset.json";
-import shot3 from "@/assets/shot-11.49.00_am.png.asset.json";
 import shot4 from "@/assets/shot-11.52.40_am.png.asset.json";
-import shot5 from "@/assets/shot-11.50.25_am.png.asset.json";
 import shot6 from "@/assets/shot-11.51.49_am.png.asset.json";
 import shot7 from "@/assets/shot-12.01.33_pm.png.asset.json";
+import studentsShot from "@/assets/new-app-students.png.asset.json";
+import enrollmentsShot from "@/assets/new-app-enrollments.png.asset.json";
+import paymentsShot from "@/assets/new-app-payments.png.asset.json";
+import classesShot from "@/assets/new-app-classes.png.asset.json";
+import formsShot from "@/assets/new-app-registration-forms.png.asset.json";
 
 const shots = [
+  { src: studentsShot.url, title: "Student Directory", caption: "Every student, their course, payment status, and contact info at a glance." },
+  { src: enrollmentsShot.url, title: "Enrollment & Registration", caption: "Your branded catalog page where students self-enroll and pay online." },
+  { src: paymentsShot.url, title: "Payments, Financing & Sponsors", caption: "Tuition, deposits, balances, loan options via Fortify Education, and sponsor billing in one place." },
+  { src: classesShot.url, title: "Classes", caption: "Every class, its dates, teacher and open seats in one list." },
+  { src: formsShot.url, title: "Registration Forms", caption: "Build a registration form once and reuse it across classes." },
   { src: shot1.url, title: "Owner Dashboard", caption: "One view of enrollment, revenue, and completion. No exports required." },
-  { src: shot5.url, title: "Enrollment & Registration", caption: "Your branded catalog page where students self-enroll and pay online." },
-  { src: shot2.url, title: "Payments, Financing & Sponsors", caption: "Tuition, deposits, balances, loan options via Fortify Education, and sponsor billing in one place." },
-  { src: shot3.url, title: "Student Directory", caption: "Every student, their course, payment status, and contact info at a glance." },
   { src: shot4.url, title: "Learning, Attendance & Grades", caption: "Program details, schedule, modules, grades, and attendance inside one course view." },
   { src: shot7.url, title: "Certificates & Student Portal", caption: "Students see their courses, schedule, grades, certificates, and payments." },
   { src: shot6.url, title: "Team Access", caption: "Bring owners, admins, and instructors into your school with role-based invites." },
@@ -86,11 +90,11 @@ export const Solution = () => {
               onClick={() => setOpen(active)}
               className="block w-full rounded-2xl border border-border bg-card overflow-hidden focus:outline-none focus:ring-2 focus:ring-primary/30"
             >
-              <div className="aspect-[16/10] overflow-hidden bg-muted">
+              <div className="aspect-[1126/798] overflow-hidden bg-muted">
                 <img
                   src={shots[active].src}
                   alt={shots[active].title}
-                  className="w-full h-full object-contain"
+                  className="w-full h-full object-contain object-top"
                 />
               </div>
             </button>
@@ -117,12 +121,12 @@ export const Solution = () => {
                 }`}
                 aria-label={`View ${shot.title}`}
               >
-                <div className="aspect-[16/10] bg-muted">
+                <div className="aspect-[1126/798] bg-muted">
                   <img
                     src={shot.src}
                     alt={shot.title}
                     loading="lazy"
-                    className="w-full h-full object-contain"
+                    className="w-full h-full object-contain object-top"
                   />
                 </div>
               </button>
