@@ -1,24 +1,18 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import { Seo } from "@/components/Seo";
 import { blogPosts } from "@/data/blogPosts";
 import { ArrowRight } from "lucide-react";
 
 const Blog = () => {
   return (
     <div className="min-h-screen">
-      <Helmet>
-        <title>Blog | GO ACADEMIX — Allied Health School Operations</title>
-        <meta
-          name="description"
-          content="Playbooks, buyer guides, and compliance tips for allied health school owners. Written by the team behind GO ACADEMIX."
-        />
-        <link rel="canonical" href="/blog" />
-        <meta property="og:title" content="GO ACADEMIX Blog" />
-        <meta property="og:url" content="/blog" />
-        <meta property="og:type" content="website" />
-      </Helmet>
+      <Seo
+        title="Blog | GO ACADEMIX — Allied Health School Operations"
+        description="Playbooks, buyer guides, and compliance tips for allied health school owners. Written by the team behind GO ACADEMIX."
+        path="/blog"
+      />
       <Header />
       <main className="pt-32 pb-24">
         <div className="container mx-auto px-6 max-w-4xl">

@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import { Seo } from "@/components/Seo";
 import { Link } from "react-router-dom";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -7,11 +7,11 @@ import { termsOfUse } from "@/data/termsOfUse";
 export default function Terms() {
   return (
     <div className="min-h-screen flex flex-col">
-      <Helmet>
-        <title>Terms of Use | GO ACADEMIX</title>
-        <meta name="description" content="GO ACADEMIX Terms of Use governing access to our platform, website, software, and related services." />
-        <link rel="canonical" href="https://goacademix.com/terms" />
-      </Helmet>
+      <Seo
+        title="Terms of Use | GO ACADEMIX"
+        description="GO ACADEMIX Terms of Use governing access to our platform, website, software, and related services."
+        path="/terms"
+      />
       <Header />
       <main className="flex-1 pt-32 pb-20">
         <article className="mx-auto max-w-3xl px-6 text-foreground break-words">

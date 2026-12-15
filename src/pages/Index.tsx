@@ -6,10 +6,16 @@ import { SocialProof } from "@/components/SocialProof";
 import { PressMentions } from "@/components/PressMentions";
 import { CostComparison } from "@/components/CostComparison";
 import { Footer } from "@/components/Footer";
+import { Seo } from "@/components/Seo";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
+      <Seo
+        title="GO ACADEMIX - The Future of Allied Health Certificate Learning"
+        description="One platform for Allied Health schools. Enrollment, compliance, learning, and reporting in a single place, built by school owners who get it."
+        path="/"
+      />
       <Header />
       <main>
         <Hero />

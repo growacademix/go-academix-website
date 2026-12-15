@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import { Seo } from "@/components/Seo";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { privacyPolicy } from "@/data/privacyPolicy";
@@ -6,11 +6,11 @@ import { privacyPolicy } from "@/data/privacyPolicy";
 export default function Privacy() {
   return (
     <div className="min-h-screen flex flex-col">
-      <Helmet>
-        <title>Privacy Policy | GO ACADEMIX</title>
-        <meta name="description" content="GO ACADEMIX Privacy Policy: how we collect, use, store, and share information across our website and services." />
-        <link rel="canonical" href="https://goacademix.com/privacy" />
-      </Helmet>
+      <Seo
+        title="Privacy Policy | GO ACADEMIX"
+        description="GO ACADEMIX Privacy Policy: how we collect, use, store, and share information across our website and services."
+        path="/privacy"
+      />
       <Header />
       <main className="flex-1 pt-32 pb-20">
         <article className="mx-auto max-w-3xl px-6 text-foreground">

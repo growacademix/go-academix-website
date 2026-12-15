@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Link, useParams } from "react-router-dom";
 import NotFound from "./NotFound";
 import { Helmet } from "react-helmet-async";
+import { SITE_ORIGIN } from "@/components/Seo";
 import { getPostBySlug, blogPosts } from "@/data/blogPosts";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -69,7 +70,7 @@ const BlogPost = () => {
 
   if (!post) return <NotFound />;
 
-  const url = `/blog/${post.slug}`;
+  const url = `${SITE_ORIGIN}/blog/${post.slug}`;
   const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2);
 
   const jsonLd = {
@@ -89,7 +90,9 @@ const BlogPost = () => {
         <meta name="description" content={post.description} />
         <meta name="keywords" content={post.keywords} />
         <link rel="canonical" href={url} />
-        <meta property="og:title" content={post.title} />
+        <meta property="og:title" content={`${post.title} | GO ACADEMIX`} />
+        <meta name="twitter:title" content={`${post.title} | GO ACADEMIX`} />
+        <meta name="twitter:description" content={post.description} />
         <meta property="og:description" content={post.description} />
         <meta property="og:url" content={url} />
         <meta property="og:type" content="article" />

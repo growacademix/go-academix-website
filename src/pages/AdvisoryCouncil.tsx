@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { Seo } from "@/components/Seo";
 import { PhoneLink } from "@/components/PhoneLink";
 import { ArrowRight, CheckCircle2, Mail, Calendar, Users, MessageSquare, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -56,6 +57,11 @@ const ExpectationCard = ({ item }: { item: typeof expectations[number] }) => (
 export const AdvisoryCouncil = () => {
   return (
     <div className="min-h-screen">
+      <Seo
+        title="Founding Advisory Council | GO ACADEMIX"
+        description="Join the GO ACADEMIX Advisory Council: get early access and help shape the platform built for Allied Health school owners."
+        path="/advisorycouncil"
+      />
       <Header />
       <main>
         <section className="pt-32 pb-20 bg-accent/50">

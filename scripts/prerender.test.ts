@@ -62,3 +62,20 @@ test("blog HTML contains the article rather than an empty app shell", () => {
   expect(html).toContain("Where they started");
   expect(html).toContain("Book a free consultation");
 });
+
+test("every pre-rendered page carries its own title, description and canonical", () => {
+  const titles = new Set<string>();
+  for (const pathname of paths) {
+    const html = fs.readFileSync(outputFile(pathname), "utf8");
+    const head = html.slice(0, html.indexOf("</head>"));
+    const pageTitles = [...head.matchAll(/<title[^>]*>([^<]+)<\/title>/g)].map((m) => m[1]);
+    expect(pageTitles.length).toBe(1);
+    titles.add(pageTitles[0]);
+    expect([...head.matchAll(/<meta[^>]*name="description"/g)].length).toBe(1);
+    const canonicals = [...head.matchAll(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/g)].map((m) => m[1]);
+    expect(canonicals).toEqual([`https://goacademix.com${pathname}`]);
+    expect([...head.matchAll(/property="og:title"/g)].length).toBe(1);
+    expect(head).toContain(`property="og:url" content="https://goacademix.com${pathname}"`);
+  }
+  expect(titles.size).toBe(paths.length);
+});

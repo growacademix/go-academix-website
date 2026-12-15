@@ -20,6 +20,23 @@ function isPublicMarketingPath(pathname) {
     && !pathname.includes("\\");
 }
 
+// Swap the sitewide head tags for the page's own, so each static file carries its own title, description and canonical.
+function applyHead(template, head, pathname) {
+  const canonical = `${SITE_ORIGIN}${pathname}`;
+  if (!/<title[^>]*>[^<]+<\/title>/.test(head.title)) throw new Error(`Missing page title for ${pathname}`);
+  if (!/name="description" content="[^"]+"/.test(head.meta)) throw new Error(`Missing page description for ${pathname}`);
+  if (!head.link.includes(`rel="canonical" href="${canonical}"`)) throw new Error(`Missing self-referencing canonical for ${pathname}`);
+
+  let html = template.replace(/[ \t]*<title>[\s\S]*?<\/title>\n?/, "");
+  for (const [, key] of head.meta.matchAll(/\b(?:name|property)="([^"]+)"/g)) {
+    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    html = html.replace(new RegExp(`[ \\t]*<meta\\s+(?:name|property)="${escaped}"[^>]*>\\n?`, "g"), "");
+  }
+  html = html.replace(/[ \t]*<link\s+rel="canonical"[^>]*>\n?/g, "");
+  const tags = [head.title, head.meta, head.link, head.script].filter(Boolean).join("\n    ");
+  return html.replace("</head>", () => `    ${tags}\n  </head>`);
+}
+
 try {
   const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");
   const sitemap = fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8");
@@ -38,10 +55,10 @@ try {
   const { render } = await import(pathToFileURL(serverBundle).href);
 
   for (const pathname of paths) {
-    const appHtml = render(pathname);
+    const { html: appHtml, head } = render(pathname);
     if (!appHtml.trim()) throw new Error(`Empty pre-rendered content for ${pathname}`);
 
-    const html = template.replace('<div id="root"></div>', () => `<div id="root" data-prerender-path="${pathname}">${appHtml}</div>`);
+    const html = applyHead(template, head, pathname).replace('<div id="root"></div>', () => `<div id="root" data-prerender-path="${pathname}">${appHtml}</div>`);
     const output = pathname === "/"
       ? path.join(dist, "index.html")
       : path.join(dist, pathname.slice(1), "index.html");

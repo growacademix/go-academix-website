@@ -1,5 +1,6 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { Seo } from "@/components/Seo";
 import { Calendar } from "lucide-react";
 
 const CALENDAR_EMBED_URL =
@@ -8,6 +9,11 @@ const CALENDAR_EMBED_URL =
 export const BookDemo = () => {
   return (
     <div className="min-h-screen flex flex-col">
+      <Seo
+        title="Book a Demo | GO ACADEMIX"
+        description="Pick a time for a live walkthrough of GO ACADEMIX and see enrollment, payments, learning, and compliance reporting for your Allied Health school."
+        path="/book-demo"
+      />
       <Header />
       <main className="flex-1 pt-28 pb-12">
         <div className="container mx-auto px-4 sm:px-6">
