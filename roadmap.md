@@ -7,3 +7,11 @@
 - [x] Add the supplied complete /terms page and footer link, keeping all 22 sections and the provided dates.
 - [x] Verify both legal pages, every supplied paragraph, their footer links, and the regenerated 15-page sitemap on desktop and phone layouts.
 - [x] Verify all 13 current marketing pages and report the inventory and removals; browser checks passed for missing routes, scoped noindex, Login links, robots.txt and phone layout.
+
+# Pre-render public pages
+
+- [x] Reuse the existing React routes and content for build-time rendering.
+- [x] Generate static HTML for every sitemap page, with a 100-page safety cap and no application routes.
+- [x] Verify generated business, legal and blog content without JavaScript.
+- [x] Verify hydration, navigation and interactive features with JavaScript enabled.
+- [x] Verify unknown routes render the 404 page and /login redirects without hydration errors.
