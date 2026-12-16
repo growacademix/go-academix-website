@@ -1,7 +1,7 @@
 import { Users, Linkedin } from "lucide-react";
-import jocelynHeadshot from "@/assets/jocelyn-headshot.png.asset.json";
-import connorHeadshot from "@/assets/connor-headshot.png.asset.json";
-import masonHeadshot from "@/assets/mason-headshot.png.asset.json";
+import jocelynHeadshot from "@/assets/jocelyn-headshot.webp.asset.json";
+import connorHeadshot from "@/assets/connor-headshot.webp.asset.json";
+import masonHeadshot from "@/assets/mason-headshot.webp.asset.json";
 
 const leaders = [
   {

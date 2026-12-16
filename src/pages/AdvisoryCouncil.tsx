@@ -5,7 +5,7 @@ import { Seo } from "@/components/Seo";
 import { PhoneLink } from "@/components/PhoneLink";
 import { ArrowRight, CheckCircle2, Mail, Calendar, Users, MessageSquare, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
-import foundersPhoto from "@/assets/connor-jocelyn-2025.jpg.asset.json";
+import foundersPhoto from "@/assets/connor-jocelyn-2025.webp.asset.json";
 
 const benefits = [
   {

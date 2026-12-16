@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar, Mail, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import heroVideoAsset from "@/assets/hero-video.mp4.asset.json";
+import heroPosterAsset from "@/assets/hero-video-poster.jpg.asset.json";
 
 export const Hero = () => {
   return (
@@ -49,6 +50,8 @@ export const Hero = () => {
             <div className="rounded-2xl border border-border overflow-hidden bg-[hsl(var(--brand-ink))] aspect-[4/3] relative shadow-lg [&_video::-webkit-media-controls-play-button]:text-primary [&_video::-webkit-media-controls-play-button]:hover:text-primary/90 [&_video::-webkit-media-controls-play-button]:drop-shadow-sm">
               <video
                 src={heroVideoAsset.url}
+                poster={heroPosterAsset.url}
+                preload="none"
                 controls
                 loop
                 playsInline

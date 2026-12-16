@@ -8,11 +8,11 @@ import enrollmentsShot from "@/assets/new-app-enrollments.png.asset.json";
 import paymentsShot from "@/assets/new-app-payments.png.asset.json";
 import classesShot from "@/assets/new-app-classes.png.asset.json";
 import formsShot from "@/assets/new-app-registration-forms.png.asset.json";
-import enrollmentPageShot from "@/assets/brightpath-enrollment-page.png.asset.json";
-import ownerDashboardShot from "@/assets/new-app-owner-dashboard.png.asset.json";
-import classCalendarShot from "@/assets/new-app-class-calendar.png.asset.json";
-import learningContentShot from "@/assets/new-app-learning-content.png.asset.json";
-import studentPortalShot from "@/assets/new-app-student-portal.png.asset.json";
+import enrollmentPageShot from "@/assets/brightpath-enrollment-page.webp.asset.json";
+import ownerDashboardShot from "@/assets/new-app-owner-dashboard.webp.asset.json";
+import classCalendarShot from "@/assets/new-app-class-calendar.webp.asset.json";
+import learningContentShot from "@/assets/new-app-learning-content.webp.asset.json";
+import studentPortalShot from "@/assets/new-app-student-portal.webp.asset.json";
 
 const shots = [
   { src: studentsShot.url, title: "Student Directory", caption: "Every student, their course, payment status, and contact info at a glance." },

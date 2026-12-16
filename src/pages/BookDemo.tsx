@@ -1,12 +1,17 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
+import { useEffect, useState } from "react";
 import { Calendar } from "lucide-react";
 
 const CALENDAR_EMBED_URL =
   "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1As3Xpq5uWK7VJmTvU0lDvlIB7iZpTKnBE2WocnKb-qIOfJ-PX9RjRGSRsap5SSwgHYOt0dvCv?gv=true";
 
 export const BookDemo = () => {
+  // The calendar is added after the page loads: the cookie banner swaps blocked iframes, which must not happen to pre-rendered markup.
+  const [showCalendar, setShowCalendar] = useState(false);
+  useEffect(() => setShowCalendar(true), []);
+
   return (
     <div className="min-h-screen flex flex-col">
       <Seo
@@ -32,13 +37,17 @@ export const BookDemo = () => {
 
           <div className="max-w-5xl mx-auto">
             <div className="rounded-2xl border border-border bg-card p-1.5 sm:p-2 shadow-sm overflow-hidden">
-              <iframe
-                src={CALENDAR_EMBED_URL}
-                title="Book a 30-minute demo with Jocelyn at GO ACADEMIX"
-                className="w-full border-0 rounded-xl h-[calc(100vh-260px)] min-h-[560px] max-h-[900px]"
-                frameBorder={0}
-                allow="fullscreen"
-              />
+              <div className="w-full rounded-xl h-[calc(100vh-260px)] min-h-[560px] max-h-[900px]">
+                {showCalendar && (
+                  <iframe
+                    src={CALENDAR_EMBED_URL}
+                    title="Book a 30-minute demo with Jocelyn at GO ACADEMIX"
+                    className="w-full h-full border-0 rounded-xl"
+                    frameBorder={0}
+                    allow="fullscreen"
+                  />
+                )}
+              </div>
             </div>
 
             <p className="text-center text-sm text-muted-foreground mt-6">

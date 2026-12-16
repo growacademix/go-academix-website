@@ -1,6 +1,6 @@
 import { CheckCircle2, Quote } from "lucide-react";
-import ahctLogo from "@/assets/ahct-logo.png.asset.json";
-import inspireLogo from "@/assets/inspire-cna-logo.png.asset.json";
+import ahctLogo from "@/assets/ahct-logo.webp.asset.json";
+import inspireLogo from "@/assets/inspire-cna-logo.webp.asset.json";
 import logo from "@/assets/go-academix-icon-color.png.asset.json";
 
 const stats = [
