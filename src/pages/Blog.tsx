@@ -1,4 +1,5 @@
 import { Header } from "@/components/Header";
+import { formatPostDate } from "@/lib/formatDate";
 import { Footer } from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { Seo } from "@/components/Seo";
@@ -39,7 +40,7 @@ const Blog = () => {
                 <div className="flex items-center gap-3 text-xs uppercase tracking-widest font-mono text-muted-foreground mb-4">
                   <span className="text-primary">{post.category}</span>
                   <span>·</span>
-                  <span>{new Date(post.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</span>
+                  <span>{formatPostDate(post.date)}</span>
                   <span>·</span>
                   <span>{post.readTime}</span>
                 </div>

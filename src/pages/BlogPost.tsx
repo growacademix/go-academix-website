@@ -7,6 +7,7 @@ import { SITE_ORIGIN } from "@/components/Seo";
 import { getPostBySlug, blogPosts } from "@/data/blogPosts";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { formatPostDate } from "@/lib/formatDate";
 import enrollmentScreenshot from "@/assets/shot-11.50.25_am.png.asset.json";
 import revenueGrowth from "@/assets/cna-school-revenue-growth.jpg.asset.json";
 
@@ -114,11 +115,7 @@ const BlogPost = () => {
             <span className="text-primary">{post.category}</span>
             <span>·</span>
             <span>
-              {new Date(post.date).toLocaleDateString("en-US", {
-                month: "long",
-                day: "numeric",
-                year: "numeric",
-              })}
+              {formatPostDate(post.date)}
             </span>
             <span>·</span>
             <span>{post.readTime}</span>

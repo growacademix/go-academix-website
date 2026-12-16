@@ -1,8 +1,13 @@
+import { useEffect, useState } from "react";
 import { Linkedin } from "lucide-react";
 import { Link } from "react-router-dom";
 import logo from "@/assets/go-academix-stacked-color.png.asset.json";
 
 export const Footer = () => {
+  // The saved page carries the year it was built in; swap in the visitor's current year once loaded.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
   return (
     <footer className="border-t border-border bg-accent/50 py-12">
       <div className="container mx-auto px-6">
@@ -12,7 +17,7 @@ export const Footer = () => {
           </div>
 
           <p className="text-sm text-muted-foreground text-center">
-            © {new Date().getFullYear()} GO ACADEMIX. Transforming healthcare education.
+            © <span key={mounted ? "current" : "saved"} suppressHydrationWarning>{new Date().getFullYear()}</span> GO ACADEMIX. Transforming healthcare education.
           </p>
 
           <div className="flex flex-wrap justify-center items-center gap-6 text-sm text-muted-foreground">

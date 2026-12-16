@@ -8,3 +8,4 @@
 - Public pages set title, description, canonical and share tags through src/components/Seo.tsx (or Helmet), and scripts/prerender.mjs swaps them into each page's static head, failing the build when a page lacks a title, description or self-referencing canonical. Why: crawlers that skip JavaScript must see page-specific tags, without duplicates after hydration.
 - Third-party embeds (iframes) on pre-rendered pages render only after mount, inside a sized placeholder. Why: the cookie-consent script swaps blocked iframes before hydration, which breaks hydration of pre-rendered markup.
 - The hero video uses a poster image and preload="none". Why: the video must not download until a visitor presses play.
+- Anything rendered from the clock or time zone must match between build and browser: format dates with src/lib/formatDate.ts (fixed UTC) and remount clock-derived text after mount. Why: pre-rendered pages are built in UTC and hydrated in the visitor's time zone, later.
