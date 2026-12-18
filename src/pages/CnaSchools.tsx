@@ -137,6 +137,13 @@ const CnaSchools = () => {
                   Hi! We’re Jocelyn and Connor.
                 </h1>
 
+                <figure className="min-w-0 lg:hidden">
+                  <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
+                    <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full h-auto" />
+                  </div>
+                  <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
+                </figure>
+
                 <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
                   We operate a school that trains <span className="font-semibold text-foreground">1,000+ CNA students per year.</span> We built the support organization we wish we had when we were starting out.
                 </p>
@@ -174,7 +181,7 @@ const CnaSchools = () => {
                 </p>
               </div>
 
-              <figure className="min-w-0">
+              <figure className="hidden lg:block min-w-0">
                 <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
                   <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full h-auto" />
                 </div>
