@@ -170,9 +170,6 @@ const CnaSchools = () => {
                       <ArrowRight className="ml-2 w-4 h-4" />
                     </Link>
                   </Button>
-                  <Button asChild size="lg" variant="outline" className="rounded-full">
-                    <a href="#cna-help">See the three ways we help</a>
-                  </Button>
                 </div>
 
                 <p className="flex items-start gap-2 text-sm text-muted-foreground">
