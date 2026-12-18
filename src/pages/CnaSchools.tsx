@@ -324,40 +324,6 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section id="cna-workflows" className="py-24 lg:py-32 bg-muted/40 scroll-mt-24">
-          <div className="container mx-auto px-6">
-            <div className="text-center mb-16 max-w-3xl mx-auto">
-              <span className="pill-badge mb-6">
-                <Users className="w-4 h-4" />
-                One connected system
-              </span>
-              <h2 className="heading-xxl text-4xl lg:text-6xl mt-6 mb-6">
-                The moving parts of your CNA program, <span className="text-primary">in one place.</span>
-              </h2>
-              <p className="text-lg text-muted-foreground">
-                Stop passing the same student information between separate tools. GO ACADEMIX connects the work your team already does every day.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 max-w-7xl mx-auto">
-              {workflows.map((workflow) => {
-                const Icon = workflow.icon;
-                return (
-                  <article key={workflow.title} className="p-8 bg-card rounded-2xl border border-border h-full">
-                    <div className="flex items-start justify-between mb-8">
-                      <div className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-primary/10 border border-primary/20">
-                        <Icon className="w-5 h-5 text-primary" />
-                      </div>
-                    </div>
-                    <h3 className="text-xl font-semibold mb-3 tracking-tight">{workflow.title}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{workflow.description}</p>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
         <section className="py-24 lg:py-32">
           <div className="container mx-auto px-6">
             <div className="grid lg:grid-cols-2 gap-16 items-center max-w-7xl mx-auto">
@@ -396,6 +362,40 @@ const CnaSchools = () => {
                   </p>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cna-workflows" className="py-24 lg:py-32 bg-muted/40 scroll-mt-24">
+          <div className="container mx-auto px-6">
+            <div className="text-center mb-16 max-w-3xl mx-auto">
+              <span className="pill-badge mb-6">
+                <Users className="w-4 h-4" />
+                One connected system
+              </span>
+              <h2 className="heading-xxl text-4xl lg:text-6xl mt-6 mb-6">
+                The moving parts of your CNA program, <span className="text-primary">in one place.</span>
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                Stop passing the same student information between separate tools. GO ACADEMIX connects the work your team already does every day.
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 max-w-7xl mx-auto">
+              {workflows.map((workflow) => {
+                const Icon = workflow.icon;
+                return (
+                  <article key={workflow.title} className="p-8 bg-card rounded-2xl border border-border h-full">
+                    <div className="flex items-start justify-between mb-8">
+                      <div className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-primary/10 border border-primary/20">
+                        <Icon className="w-5 h-5 text-primary" />
+                      </div>
+                    </div>
+                    <h3 className="text-xl font-semibold mb-3 tracking-tight">{workflow.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{workflow.description}</p>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>
