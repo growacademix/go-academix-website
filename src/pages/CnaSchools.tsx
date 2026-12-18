@@ -21,8 +21,6 @@ import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
 import foundersPhoto from "@/assets/connor-jocelyn-2025.webp.asset.json";
 import studentPortalShot from "@/assets/new-app-student-portal.webp.asset.json";
-import ahctLogo from "@/assets/ahct-logo.webp.asset.json";
-import inspireLogo from "@/assets/inspire-cna-logo.webp.asset.json";
 import contentHero from "@/assets/cna-content-hero.png.asset.json";
 import heartDiagram from "@/assets/cna-content-heart-diagram.png.asset.json";
 import pressureInjury from "@/assets/cna-content-pressure-injury-stages.png.asset.json";
@@ -166,20 +164,6 @@ const CnaSchools = () => {
                 </div>
                 <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
               </figure>
-            </div>
-          </div>
-        </section>
-
-        <section className="border-y border-border bg-card py-10" aria-label="Built and used by schools">
-          <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-8">
-              <p className="text-xl font-semibold tracking-tight text-center lg:text-left max-w-lg">
-                Built and used by schools graduating 300+ students a month.
-              </p>
-              <div className="flex flex-wrap items-center justify-center gap-10 sm:gap-16">
-                <img src={ahctLogo.url} alt="Allied Health Career Training" loading="lazy" className="h-20 w-36 object-contain" />
-                <img src={inspireLogo.url} alt="Inspire CNA School" loading="lazy" className="h-20 w-36 object-contain" />
-              </div>
             </div>
           </div>
         </section>
