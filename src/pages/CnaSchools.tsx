@@ -152,7 +152,7 @@ const CnaSchools = () => {
                   <ol aria-label="Three ways we help your school" className="space-y-4">
                     {waysWeHelp.map((way, index) => (
                       <li key={way.title} className="flex items-start gap-3">
-                        <div className="shrink-0 [&_svg]:w-10 [&_svg]:h-10"><ServiceBooks filled={index + 1} /></div>
+                        <span className="shrink-0 w-10 text-2xl font-semibold leading-tight text-primary">{index + 1}.</span>
                         <div className="min-w-0">
                           <p className="font-semibold text-foreground">{way.title}</p>
                           <p className="text-sm text-muted-foreground leading-relaxed">{way.summary}</p>
