@@ -19,7 +19,7 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/compone
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
-import enrollmentsShot from "@/assets/new-app-enrollments.png.asset.json";
+import foundersPhoto from "@/assets/connor-jocelyn-2025.webp.asset.json";
 import studentPortalShot from "@/assets/new-app-student-portal.webp.asset.json";
 import ahctLogo from "@/assets/ahct-logo.webp.asset.json";
 import inspireLogo from "@/assets/inspire-cna-logo.webp.asset.json";
@@ -41,19 +41,25 @@ const contentExamples = [
   { title: "Vital signs", src: vitalSigns.url, width: 1500, height: 1000 },
 ];
 
+const ServiceBooks = ({ filled }: { filled: number }) => (
+  <svg viewBox="0 0 768 768" className="w-16 h-16 shrink-0" aria-hidden="true">
+    <rect x="83" y="186" width="132" height="414" rx="38" className="fill-brand-ink stroke-brand-ink" strokeWidth="12" />
+    <rect x="254" y="118" width="132" height="482" rx="38" className={filled >= 2 ? "fill-brand-teal stroke-brand-teal" : "fill-border stroke-border"} strokeWidth="12" />
+    <rect x="500" y="143" width="132" height="457" rx="38" transform="rotate(16 566 371)" className={filled >= 3 ? "fill-brand-green stroke-brand-green" : "fill-border stroke-border"} strokeWidth="12" />
+    <rect x="32" y="630" width="704" height="38" rx="19" className="fill-brand-ink" />
+  </svg>
+);
+
 const waysWeHelp = [
   {
-    icon: LayoutDashboard,
-    title: "The platform",
+    title: "The Platform",
     description: "Bring enrollment, payments, classes, learning, and student records together. Give your team one place to run the school instead of juggling spreadsheets.",
   },
   {
-    icon: BookOpen,
     title: "Ready-to-teach CNA course content",
     description: "Add CNA course content built by GO ACADEMIX to support your program. Available as an optional add-on alongside the platform.",
   },
   {
-    icon: TrendingUp,
     title: "Growth marketing",
     description: "Get help attracting prospective students from our sister team, GROW ACADEMIX. Connect the work of filling your classes with the tools to run them.",
   },
@@ -127,13 +133,13 @@ const CnaSchools = () => {
                 </span>
 
                 <h1 className="heading-xxl text-4xl sm:text-5xl lg:text-6xl break-words">
-                  Fill your CNA classes and{" "}
-                  <span className="text-primary">stop running your school from spreadsheets.</span>
+                  Hi! We’re Jocelyn and Connor.
                 </h1>
 
                 <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-                  GO ACADEMIX brings enrollment, payments, classes, coursework, attendance, grades, and student records together. Your team enters information once and can spend more time helping students move forward.
+                  We operate a school that trains <span className="font-semibold text-foreground">1,000+ CNA students per year.</span> We built the support organization we wish we had when we were starting out.
                 </p>
+                <p className="text-xl font-semibold text-foreground">These are the three ways we help.</p>
 
                 <div className="flex flex-col sm:flex-row gap-3">
                   <Button asChild size="lg" className="rounded-full px-4 sm:px-8">
@@ -144,7 +150,7 @@ const CnaSchools = () => {
                     </Link>
                   </Button>
                   <Button asChild size="lg" variant="outline" className="rounded-full">
-                    <a href="#cna-workflows">See how it works</a>
+                    <a href="#cna-help">See the three ways we help</a>
                   </Button>
                 </div>
 
@@ -154,20 +160,12 @@ const CnaSchools = () => {
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
-                <div className="aspect-[1126/798] bg-muted">
-                  <img
-                    src={enrollmentsShot.url}
-                    alt="GO ACADEMIX enrollment and registration screen showing classes and student enrollment details"
-                    className="w-full h-full object-contain object-top"
-                  />
+              <figure className="min-w-0">
+                <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
+                  <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full h-auto" />
                 </div>
-                <div className="p-5 border-t border-border">
-                  <p className="text-sm text-muted-foreground">
-                    Class selection, registration, and payment details stay connected to the student record.
-                  </p>
-                </div>
-              </div>
+                <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
+              </figure>
             </div>
           </div>
         </section>
@@ -186,7 +184,7 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="py-24 lg:py-32" aria-labelledby="cna-help-title">
+        <section id="cna-help" className="py-24 lg:py-32 scroll-mt-24" aria-labelledby="cna-help-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto">
               <h2 id="cna-help-title" className="heading-xxl text-4xl lg:text-5xl mb-6 text-center">Three ways we help</h2>
@@ -194,14 +192,11 @@ const CnaSchools = () => {
                 Run your school, teach your students, and reach the people looking for their next career.
               </p>
               <div className="grid md:grid-cols-3 gap-5">
-                {waysWeHelp.map((way) => {
-                  const Icon = way.icon;
+                {waysWeHelp.map((way, index) => {
                   return (
                     <article key={way.title} className="p-8 bg-card rounded-2xl border border-border">
-                      <div className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-primary/10 border border-primary/20 mb-6">
-                        <Icon className="w-5 h-5 text-primary" aria-hidden="true" />
-                      </div>
-                      <h3 className="text-xl font-semibold mb-3 tracking-tight">{way.title}</h3>
+                      <div className="mb-5"><ServiceBooks filled={index + 1} /></div>
+                      <h3 className="text-xl font-semibold mb-3 tracking-tight">{index + 1}. {way.title}</h3>
                       <p className="text-muted-foreground leading-relaxed">{way.description}</p>
                     </article>
                   );

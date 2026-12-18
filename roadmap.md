@@ -1,5 +1,8 @@
 # CNA Schools industry page
 
+- [x] Add and verify the founder-led opening and progressive one/two/three-book service icons.
+- [x] Match the numbered icons to the PDF’s filled/muted progression, retaining the GO ACADEMIX logo shape.
+
 - [x] Add the six supplied CNA course content examples with click-to-enlarge views.
 - [x] Verify all content examples and enlargement views at desktop and phone widths.
 - [x] Update the ad landing-page headline, school proof, three-part offering, and remove mono tags.
