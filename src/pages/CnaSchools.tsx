@@ -207,6 +207,29 @@ const CnaSchools = () => {
           </div>
         </section>
 
+        <section className="pb-24 lg:pb-32" aria-labelledby="cna-content-title">
+          <div className="container mx-auto px-6">
+            <div className="max-w-7xl mx-auto rounded-2xl border border-border bg-card p-8 lg:p-12">
+              <span className="pill-badge mb-6">
+                <BookOpen className="w-4 h-4" aria-hidden="true" />
+                Optional add-on
+              </span>
+              <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl mb-5">
+                CNA course content, built by GO ACADEMIX.
+              </h2>
+              <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-8">
+                Alongside the platform, we build and offer CNA course content for CNA schools. Our content is available as an optional add-on, so you can choose it for your program.
+              </p>
+              <Button asChild size="lg" variant="outline" className="rounded-full">
+                <Link to="/book-demo">
+                  Ask about CNA content
+                  <ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </section>
+
         <section className="pb-24 lg:pb-32">
           <div className="container mx-auto px-6">
             <div className="rounded-3xl p-12 lg:p-16 text-center bg-primary max-w-7xl mx-auto">
