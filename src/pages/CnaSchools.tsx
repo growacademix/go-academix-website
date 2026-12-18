@@ -29,6 +29,7 @@ import pressureInjury from "@/assets/cna-content-pressure-injury-stages.png.asse
 import rangeOfMotion from "@/assets/cna-content-range-of-motion.png.asset.json";
 import residentPositions from "@/assets/cna-content-resident-positions.png.asset.json";
 import vitalSigns from "@/assets/cna-content-vital-signs.png.asset.json";
+import revenueGrowth from "@/assets/cna-school-revenue-growth.jpg.asset.json";
 
 const contentExamples = [
   { title: "CNA course content preview", src: contentHero.url, width: 1920, height: 880 },
@@ -266,24 +267,59 @@ const CnaSchools = () => {
 
         <section className="pb-24 lg:pb-32" aria-labelledby="cna-results-title">
           <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto rounded-2xl border border-border bg-card p-8 lg:p-12">
-              <span className="pill-badge mb-6">Anonymous case study</span>
-              <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl mb-5">How we grew a CNA school's revenue 487% in one month.</h2>
-              <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-8">
-                An anonymous CNA school came to us with a strong program but not enough students. In one month, its payment dashboard's gross volume went from $5,000 to $29,375. The case study reports that the school now enrolls 18–30 students a month.
-              </p>
-              <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">
-                We rebuilt the website around enrollment, strengthened its online presence, tested paid ads, and improved the enrollment flow. As the school grew, we moved it onto GO ACADEMIX for enrollment, learning, grades, and attendance.
-              </p>
-              <p className="text-sm text-muted-foreground mb-8">These results are from one school's case study, not a guarantee of results for every school.</p>
-              <div className="flex flex-col sm:flex-row gap-3">
-                <Button asChild size="lg" className="rounded-full max-w-full h-auto min-h-11 whitespace-normal px-4 sm:px-8 py-3">
-                  <Link to="/blog/cna-school-growth-case-study">Read the full case study<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
-                </Button>
-                <Button asChild size="lg" variant="outline" className="rounded-full max-w-full h-auto min-h-11 whitespace-normal px-4 sm:px-8 py-3">
-                  <Link to="/book-demo">Talk about growing your school<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
-                </Button>
+            <div className="max-w-7xl mx-auto rounded-2xl border border-foreground bg-foreground text-background p-6 sm:p-8 lg:p-12">
+              <div className="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-center">
+                <div className="min-w-0">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-success/30 bg-success/10 px-3 py-1.5 text-xs font-medium text-success mb-6">
+                    <TrendingUp className="w-4 h-4" aria-hidden="true" />
+                    GROW ACADEMIX · Anonymous case study
+                  </span>
+                  <h2 id="cna-results-title" className="heading-xxl text-4xl sm:text-5xl lg:text-6xl mb-6">
+                    From $5,000 to <span className="text-success">$29,375</span> in one month.
+                  </h2>
+                  <p className="text-background/75 leading-relaxed mb-7">
+                    A strong CNA program. Too many empty seats. We rebuilt the path from discovery to enrollment—and kept testing what worked.
+                  </p>
+                  <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-7">
+                    <div className="rounded-2xl border border-background/15 bg-background/5 p-4 sm:p-5">
+                      <p className="text-2xl sm:text-4xl font-bold tracking-tight text-success">+487.5%</p>
+                      <p className="text-xs sm:text-sm text-background/70 mt-2">One-month gross volume growth</p>
+                    </div>
+                    <div className="rounded-2xl border border-background/15 bg-background/5 p-4 sm:p-5">
+                      <p className="text-2xl sm:text-4xl font-bold tracking-tight text-success">18–30</p>
+                      <p className="text-xs sm:text-sm text-background/70 mt-2">Students enrolling each month</p>
+                    </div>
+                  </div>
+                  <ul className="grid sm:grid-cols-2 gap-x-5 gap-y-3 text-sm text-background/75 mb-7">
+                    {["Conversion-focused website", "Trust and social presence", "Paid campaign testing", "Simpler online enrollment"].map((item) => (
+                      <li key={item} className="flex items-start gap-2">
+                        <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-brand-teal" aria-hidden="true" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="text-sm text-background/70 leading-relaxed mb-7">
+                    As the school grew, we moved it onto GO ACADEMIX for enrollment, learning, grades, and attendance.
+                  </p>
+                  <div className="flex flex-col items-start gap-4">
+                    <Link to="/blog/cna-school-growth-case-study" className="inline-flex items-center gap-2 font-semibold text-background border-b-2 border-success pb-1 hover:text-success focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-success focus-visible:ring-offset-4 focus-visible:ring-offset-foreground">
+                      Read the full case study<ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+                    <Link to="/book-demo" className="text-sm text-background/75 underline underline-offset-4 hover:text-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-success">
+                      Talk about growing your school
+                    </Link>
+                  </div>
+                </div>
+                <figure className="min-w-0">
+                  <div className="rounded-2xl bg-card p-3 sm:p-5 overflow-hidden">
+                    <img src={revenueGrowth.url} alt="Client payment dashboard showing $29,375 gross volume, up 487.5% from $5,000 in the previous period" loading="lazy" width="809" height="768" className="w-full h-auto rounded-lg" />
+                  </div>
+                  <figcaption className="text-xs text-background/60 text-center mt-4 leading-relaxed">
+                    Client payment dashboard · Previous period comparison
+                  </figcaption>
+                </figure>
               </div>
+              <p className="text-xs text-background/60 mt-8 pt-5 border-t border-background/15 leading-relaxed">These results are from one school's case study, not a guarantee of results for every school.</p>
             </div>
           </div>
         </section>
