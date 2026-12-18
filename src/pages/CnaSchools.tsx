@@ -188,7 +188,7 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="py-16 lg:py-24 border-t border-border" aria-labelledby="cna-platform-title">
+        <section className="py-16 lg:py-24 border-t border-border bg-card" aria-labelledby="cna-platform-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="min-w-0">
@@ -273,7 +273,7 @@ const CnaSchools = () => {
           </DialogContent>
         </Dialog>
 
-        <section className="py-16 lg:py-24 bg-foreground text-background" aria-labelledby="cna-results-title">
+        <section className="py-16 lg:py-24 border-t border-border bg-card text-foreground" aria-labelledby="cna-results-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto">
               <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
@@ -283,37 +283,37 @@ const CnaSchools = () => {
                     <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">Growth marketing</h2>
                   </div>
                   <h3 className="heading-xxl text-3xl lg:text-4xl mb-6">
-                    From $5,000 to <span className="text-success">$29,375</span> in one month.
+                    From $5,000 to <span className="text-primary">$29,375</span> in one month.
                   </h3>
-                  <p className="text-lg text-background/75 leading-relaxed mb-6">
+                  <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                     A strong CNA program. Too many empty seats. We rebuilt the path from discovery to enrollment—and kept testing what worked.
                   </p>
                   <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-7">
-                    <div className="rounded-2xl border border-background/15 bg-background/5 p-4 sm:p-5">
-                      <p className="text-2xl sm:text-4xl font-bold tracking-tight text-success">+487.5%</p>
-                      <p className="text-xs sm:text-sm text-background/70 mt-2">One-month gross volume growth</p>
+                    <div className="rounded-2xl border border-border bg-muted/30 p-4 sm:p-5">
+                      <p className="text-2xl sm:text-4xl font-bold tracking-tight text-primary">+487.5%</p>
+                      <p className="text-xs sm:text-sm text-muted-foreground mt-2">One-month gross volume growth</p>
                     </div>
-                    <div className="rounded-2xl border border-background/15 bg-background/5 p-4 sm:p-5">
-                      <p className="text-2xl sm:text-4xl font-bold tracking-tight text-success">18–30</p>
-                      <p className="text-xs sm:text-sm text-background/70 mt-2">Students enrolling each month</p>
+                    <div className="rounded-2xl border border-border bg-muted/30 p-4 sm:p-5">
+                      <p className="text-2xl sm:text-4xl font-bold tracking-tight text-primary">18–30</p>
+                      <p className="text-xs sm:text-sm text-muted-foreground mt-2">Students enrolling each month</p>
                     </div>
                   </div>
-                  <ul className="grid sm:grid-cols-2 gap-x-5 gap-y-3 text-sm text-background/75 mb-7">
+                  <ul className="grid sm:grid-cols-2 gap-x-5 gap-y-3 text-sm text-muted-foreground mb-7">
                     {["Conversion-focused website", "Trust and social presence", "Paid campaign testing", "Simpler online enrollment"].map((item) => (
                       <li key={item} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-brand-teal" aria-hidden="true" />
+                        <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-primary" aria-hidden="true" />
                         {item}
                       </li>
                     ))}
                   </ul>
-                  <p className="text-sm text-background/70 leading-relaxed mb-7">
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-7">
                     As the school grew, we moved it onto GO ACADEMIX for enrollment, learning, grades, and attendance.
                   </p>
                   <div className="flex flex-col items-start gap-4">
-                    <Link to="/blog/cna-school-growth-case-study" className="inline-flex items-center gap-2 font-semibold text-background border-b-2 border-success pb-1 hover:text-success focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-success focus-visible:ring-offset-4 focus-visible:ring-offset-foreground">
+                    <Link to="/blog/cna-school-growth-case-study" className="inline-flex items-center gap-2 font-semibold text-primary border-b-2 border-primary pb-1 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-card">
                       Read the full case study<ArrowRight className="w-4 h-4" aria-hidden="true" />
                     </Link>
-                    <Link to="/book-demo" className="text-sm text-background/75 underline underline-offset-4 hover:text-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-success">
+                    <Link to="/book-demo" className="text-sm text-muted-foreground underline underline-offset-4 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
                       Talk about growing your school
                     </Link>
                   </div>
@@ -322,12 +322,12 @@ const CnaSchools = () => {
                   <div className="rounded-2xl bg-card p-3 sm:p-5 overflow-hidden">
                     <img src={revenueGrowth.url} alt="Client payment dashboard showing $29,375 gross volume, up 487.5% from $5,000 in the previous period" loading="lazy" width="809" height="768" className="w-full h-auto rounded-lg" />
                   </div>
-                  <figcaption className="text-xs text-background/60 text-center mt-4 leading-relaxed">
+                  <figcaption className="text-xs text-muted-foreground text-center mt-4 leading-relaxed">
                     Client payment dashboard · Previous period comparison
                   </figcaption>
                 </figure>
               </div>
-              <p className="text-xs text-background/60 mt-8 pt-5 border-t border-background/15 leading-relaxed">These results are from one school's case study, not a guarantee of results for every school.</p>
+              <p className="text-xs text-muted-foreground mt-8 pt-5 border-t border-border leading-relaxed">These results are from one school's case study, not a guarantee of results for every school.</p>
             </div>
           </div>
         </section>
