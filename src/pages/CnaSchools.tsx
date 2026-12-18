@@ -178,7 +178,7 @@ const CnaSchools = () => {
                 </p>
               </div>
 
-              <figure className="hidden lg:block min-w-0 w-full max-w-md justify-self-center">
+              <figure className="hidden lg:block min-w-0 w-full justify-self-center">
                 <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
                   <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full aspect-[16/10] object-cover object-[center_20%]" />
                 </div>
