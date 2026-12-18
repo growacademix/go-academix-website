@@ -154,7 +154,7 @@ const CnaSchools = () => {
                       <li key={way.title} className="flex items-start gap-3">
                         <div className="shrink-0 [&_svg]:w-10 [&_svg]:h-10"><ServiceBooks filled={index + 1} /></div>
                         <div className="min-w-0">
-                          <p className="font-semibold text-foreground">{index + 1}. {way.title}</p>
+                          <p className="font-semibold text-foreground">{way.title}</p>
                           <p className="text-sm text-muted-foreground leading-relaxed">{way.summary}</p>
                         </div>
                       </li>
@@ -194,7 +194,7 @@ const CnaSchools = () => {
               <div className="min-w-0">
                 <div className="flex items-start gap-4 mb-6">
                   <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={1} /></div>
-                  <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">1. The enrollment, compliance and learning management platform</h2>
+                  <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">The enrollment, compliance and learning management platform</h2>
                 </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   One connected place to run your CNA school—from the first application to course completion. Enrollment, payments, classes, learning, and student records stay together.
@@ -224,7 +224,7 @@ const CnaSchools = () => {
               <div className="min-w-0">
                 <div className="flex items-start gap-4 mb-6">
                   <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={2} /></div>
-                  <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">2. Ready-to-teach CNA course content</h2>
+                  <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">Ready-to-teach CNA course content</h2>
                 </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   Illustrated lessons built by GO ACADEMIX and sold as an optional add-on for CNA schools. Browse a few examples below.
@@ -280,7 +280,7 @@ const CnaSchools = () => {
                 <div className="min-w-0">
                   <div className="flex items-start gap-4 mb-6">
                     <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={3} /></div>
-                    <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">3. Growth marketing</h2>
+                    <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">Growth marketing</h2>
                   </div>
                   <h3 className="heading-xxl text-3xl lg:text-4xl mb-6">
                     From $5,000 to <span className="text-success">$29,375</span> in one month.
