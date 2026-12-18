@@ -270,10 +270,6 @@ const CnaSchools = () => {
             <div className="max-w-7xl mx-auto">
               <div className="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-center">
                 <div className="min-w-0">
-                  <span className="inline-flex items-center gap-2 rounded-full border border-success/30 bg-success/10 px-3 py-1.5 text-xs font-medium text-success mb-6">
-                    <TrendingUp className="w-4 h-4" aria-hidden="true" />
-                    GROW ACADEMIX · Anonymous case study
-                  </span>
                   <h2 id="cna-results-title" className="heading-xxl text-4xl sm:text-5xl lg:text-6xl mb-6">
                     From $5,000 to <span className="text-success">$29,375</span> in one month.
                   </h2>
