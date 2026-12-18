@@ -11,6 +11,8 @@ import {
   Users,
   BookOpen,
   TrendingUp,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -102,6 +104,7 @@ const journeySteps = [
 ];
 
 const CnaSchools = () => {
+  const [activeExample, setActiveExample] = useState(0);
   const [openExample, setOpenExample] = useState<number | null>(null);
   return (
     <div className="min-h-screen">
@@ -206,48 +209,44 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="pb-24 lg:pb-32" aria-labelledby="cna-content-title">
+        <section className="pb-16 lg:pb-24" aria-labelledby="cna-content-title">
           <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto">
-              <div className="text-center max-w-3xl mx-auto mb-12">
-                <span className="pill-badge mb-6">Optional CNA content add-on</span>
-                <h2 id="cna-content-title" className="heading-xxl text-3xl sm:text-4xl lg:text-5xl mb-6">
+            <div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-8 items-center">
+              <div>
+                <span className="pill-badge mb-4">Optional CNA content add-on</span>
+                <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl mb-4">
                   A look inside our CNA course content.
                 </h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  These are examples of the CNA course content we build and sell for CNA schools. Explore the illustrated lessons below, then ask about adding the content to your program.
+                <p className="text-muted-foreground leading-relaxed mb-6">
+                  Illustrated lessons built by GO ACADEMIX and sold as an optional add-on for CNA schools. Browse a few examples below.
                 </p>
-                <p className="text-sm text-muted-foreground mt-4">Select any example to take a closer look.</p>
-              </div>
-              <button
-                type="button"
-                onClick={() => setOpenExample(0)}
-                aria-label="Enlarge CNA course content preview"
-                className="block w-full rounded-2xl border border-border overflow-hidden bg-card shadow-sm mb-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-              >
-                <img src={contentHero.url} alt="CNA course content preview" width={1920} height={880} loading="lazy" className="w-full h-auto" />
-              </button>
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                {contentExamples.slice(1).map((example, index) => (
-                  <button
-                    key={example.title}
-                    type="button"
-                    onClick={() => setOpenExample(index + 1)}
-                    aria-label={`Enlarge ${example.title}`}
-                    className="text-left rounded-2xl border border-border overflow-hidden bg-card shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 hover:border-primary/40 transition-colors"
-                  >
-                    <img src={example.src} alt={example.title} width={example.width} height={example.height} loading="lazy" className="w-full h-auto" />
-                    <div className="p-5 border-t border-border">
-                      <h3 className="font-semibold">{example.title}</h3>
-                      <span className="text-sm text-primary mt-2 inline-block">View example <ArrowRight className="inline w-4 h-4 ml-1" aria-hidden="true" /></span>
-                    </div>
-                  </button>
-                ))}
-              </div>
-              <div className="text-center mt-10">
-                <Button asChild size="lg" variant="outline" className="rounded-full px-4 sm:px-8">
+                <Button asChild variant="outline" className="rounded-full">
                   <Link to="/book-demo">Ask about CNA content<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
                 </Button>
+              </div>
+              <div className="min-w-0 rounded-2xl border border-border bg-card overflow-hidden shadow-sm">
+                <button
+                  type="button"
+                  onClick={() => setOpenExample(activeExample)}
+                  aria-label={`Enlarge ${contentExamples[activeExample].title}`}
+                  className="block w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary"
+                >
+                  <div className="aspect-[3/2] bg-muted/30">
+                    <img src={contentExamples[activeExample].src} alt={contentExamples[activeExample].title} loading="lazy" className="w-full h-full object-contain" />
+                  </div>
+                </button>
+                <div className="p-4 border-t border-border flex items-center gap-3">
+                  <button type="button" aria-label="Previous content example" onClick={() => setActiveExample((activeExample + contentExamples.length - 1) % contentExamples.length)} className="shrink-0 w-11 h-11 rounded-full border border-border flex items-center justify-center hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+                  </button>
+                  <div className="flex-1 min-w-0 text-center" aria-live="polite">
+                    <p className="font-semibold text-sm">{contentExamples[activeExample].title}</p>
+                    <p className="text-xs text-muted-foreground mt-1">{activeExample + 1} of {contentExamples.length} · Select image to enlarge</p>
+                  </div>
+                  <button type="button" aria-label="Next content example" onClick={() => setActiveExample((activeExample + 1) % contentExamples.length)} className="shrink-0 w-11 h-11 rounded-full border border-border flex items-center justify-center hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <ChevronRight className="w-5 h-5" aria-hidden="true" />
+                  </button>
+                </div>
               </div>
             </div>
           </div>
