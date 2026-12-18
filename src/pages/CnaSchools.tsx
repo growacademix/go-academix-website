@@ -50,7 +50,7 @@ const ServiceBooks = ({ filled }: { filled: number }) => (
 
 const waysWeHelp = [
   {
-    title: "The Platform",
+    title: "The enrollment, compliance and learning management platform",
     summary: "One place to run enrollment, payments, classes, and student records.",
     description: "Bring enrollment, payments, classes, learning, and student records together. Give your team one place to run the school instead of juggling spreadsheets.",
   },
