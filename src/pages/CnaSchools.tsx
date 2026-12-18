@@ -188,11 +188,14 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="pb-16 lg:pb-24" aria-labelledby="cna-platform-title">
+        <section className="py-16 lg:py-24 border-t border-border" aria-labelledby="cna-platform-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
               <div className="min-w-0">
-                <h2 id="cna-platform-title" className="heading-xxl text-4xl lg:text-5xl mb-5">The Platform</h2>
+                <div className="flex items-start gap-4 mb-6">
+                  <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={1} /></div>
+                  <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">1. The enrollment, compliance and learning management platform</h2>
+                </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   One connected place to run your CNA school—from the first application to course completion. Enrollment, payments, classes, learning, and student records stay together.
                 </p>
@@ -215,15 +218,15 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="pb-16 lg:pb-24" aria-labelledby="cna-content-title">
+        <section className="py-16 lg:py-24 border-t border-border bg-card" aria-labelledby="cna-content-title">
           <div className="container mx-auto px-6">
-            <div className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-8 items-center">
-              <div>
-                <span className="pill-badge mb-4">Optional CNA content add-on</span>
-                <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl mb-4">
-                  A look inside our CNA course content.
-                </h2>
-                <p className="text-muted-foreground leading-relaxed mb-6">
+            <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+              <div className="min-w-0">
+                <div className="flex items-start gap-4 mb-6">
+                  <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={2} /></div>
+                  <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">2. Ready-to-teach CNA course content</h2>
+                </div>
+                <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   Illustrated lessons built by GO ACADEMIX and sold as an optional add-on for CNA schools. Browse a few examples below.
                 </p>
                 <Button asChild variant="outline" className="rounded-full">
@@ -273,12 +276,16 @@ const CnaSchools = () => {
         <section className="py-16 lg:py-24 bg-foreground text-background" aria-labelledby="cna-results-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto">
-              <div className="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-center">
+              <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                 <div className="min-w-0">
-                  <h2 id="cna-results-title" className="heading-xxl text-4xl sm:text-5xl lg:text-6xl mb-6">
+                  <div className="flex items-start gap-4 mb-6">
+                    <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={3} /></div>
+                    <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">3. Growth marketing</h2>
+                  </div>
+                  <h3 className="heading-xxl text-3xl lg:text-4xl mb-6">
                     From $5,000 to <span className="text-success">$29,375</span> in one month.
-                  </h2>
-                  <p className="text-background/75 leading-relaxed mb-7">
+                  </h3>
+                  <p className="text-lg text-background/75 leading-relaxed mb-6">
                     A strong CNA program. Too many empty seats. We rebuilt the path from discovery to enrollment—and kept testing what worked.
                   </p>
                   <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-7">
