@@ -188,28 +188,6 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section id="cna-help" className="py-24 lg:py-32 scroll-mt-24" aria-labelledby="cna-help-title">
-          <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto">
-              <h2 id="cna-help-title" className="heading-xxl text-4xl lg:text-5xl mb-6 text-center">Three ways we help</h2>
-              <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12">
-                Run your school, teach your students, and reach the people looking for their next career.
-              </p>
-              <div className="grid md:grid-cols-3 gap-5">
-                {waysWeHelp.map((way, index) => {
-                  return (
-                    <article key={way.title} className="p-8 bg-card rounded-2xl border border-border">
-                      <div className="mb-5"><ServiceBooks filled={index + 1} /></div>
-                      <h3 className="text-xl font-semibold mb-3 tracking-tight">{index + 1}. {way.title}</h3>
-                      <p className="text-muted-foreground leading-relaxed">{way.description}</p>
-                    </article>
-                  );
-                })}
-              </div>
-            </div>
-          </div>
-        </section>
-
         <section className="pb-16 lg:pb-24" aria-labelledby="cna-platform-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
