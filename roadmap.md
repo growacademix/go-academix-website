@@ -1,3 +1,8 @@
+# CNA service row redesign
+
+- [x] Align all three services as distinct matching white sections.
+- [x] Check desktop and phone layouts, content viewer, and service links.
+
 # CNA Schools industry page
 
 - [x] Add and verify the founder-led opening and progressive one/two/three-book service icons.

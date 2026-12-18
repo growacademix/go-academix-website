@@ -188,12 +188,12 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="py-16 lg:py-24 border-t border-border bg-card" aria-labelledby="cna-platform-title">
+        <section className="py-14 sm:py-16 lg:py-20 border-t border-border bg-card" aria-labelledby="cna-platform-title">
           <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
               <div className="min-w-0">
-                <div className="flex items-start gap-4 mb-6">
-                  <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={1} /></div>
+                <div className="flex flex-col items-start gap-3 mb-5">
+                  <div className="shrink-0"><ServiceBooks filled={1} /></div>
                   <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">The enrollment, compliance and learning management platform</h2>
                 </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
@@ -207,7 +207,7 @@ const CnaSchools = () => {
                     </li>
                   ))}
                 </ul>
-                <Button asChild variant="outline" className="rounded-full">
+                <Button asChild variant="outline" className="rounded-full h-auto min-h-11 py-3 whitespace-normal text-center">
                   <a href="#cna-workflows">Explore the platform<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></a>
                 </Button>
               </div>
@@ -218,18 +218,26 @@ const CnaSchools = () => {
           </div>
         </section>
 
-        <section className="py-16 lg:py-24 border-t border-border bg-card" aria-labelledby="cna-content-title">
+        <section className="py-14 sm:py-16 lg:py-20 border-t border-border bg-card" aria-labelledby="cna-content-title">
           <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
               <div className="min-w-0">
-                <div className="flex items-start gap-4 mb-6">
-                  <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={2} /></div>
+                <div className="flex flex-col items-start gap-3 mb-5">
+                  <div className="shrink-0"><ServiceBooks filled={2} /></div>
                   <h2 id="cna-content-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">Ready-to-teach CNA course content</h2>
                 </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   Illustrated lessons built by GO ACADEMIX and sold as an optional add-on for CNA schools. Browse a few examples below.
                 </p>
-                <Button asChild variant="outline" className="rounded-full">
+                <ul className="space-y-3 mb-7 text-muted-foreground">
+                  {["Illustrated CNA lessons built by GO ACADEMIX.", "Examples covering vital signs, resident care, and more.", "Available as an optional add-on for your CNA program."].map((item) => (
+                    <li key={item} className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Button asChild variant="outline" className="rounded-full h-auto min-h-11 py-3 whitespace-normal text-center">
                   <Link to="/book-demo">Ask about CNA content<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
                 </Button>
               </div>
@@ -273,22 +281,41 @@ const CnaSchools = () => {
           </DialogContent>
         </Dialog>
 
-        <section className="py-16 lg:py-24 border-t border-border bg-card text-foreground" aria-labelledby="cna-results-title">
+        <section className="py-14 sm:py-16 lg:py-20 border-t border-border bg-card" aria-labelledby="cna-results-title">
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto">
-              <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+              <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-start">
                 <div className="min-w-0">
-                  <div className="flex items-start gap-4 mb-6">
-                    <div className="shrink-0 rounded-xl bg-card p-1"><ServiceBooks filled={3} /></div>
+                  <div className="flex flex-col items-start gap-3 mb-5">
+                    <div className="shrink-0"><ServiceBooks filled={3} /></div>
                     <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">Growth marketing</h2>
                   </div>
-                  <h3 className="heading-xxl text-3xl lg:text-4xl mb-6">
+                  <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                    Help filling your classes from our sister team, GROW ACADEMIX. Connect the work of attracting students with the tools to run your school.
+                  </p>
+                  <ul className="space-y-3 mb-7 text-muted-foreground">
+                    {["Conversion-focused website", "Trust and social presence", "Paid campaign testing", "Simpler online enrollment"].map((item) => (
+                      <li key={item} className="flex items-start gap-3">
+                        <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5 text-primary" aria-hidden="true" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="flex flex-col items-start gap-4">
+                    <Button asChild variant="outline" className="rounded-full h-auto min-h-11 py-3 whitespace-normal text-center">
+                      <Link to="/book-demo">Talk about growing your school<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
+                    </Button>
+                    <Link to="/blog/cna-school-growth-case-study" className="inline-flex items-center gap-2 text-sm font-semibold text-primary underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                      Read the full case study<ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </div>
+                <figure className="min-w-0 rounded-2xl border border-border bg-card overflow-hidden shadow-sm">
+                  <div className="p-5 sm:p-6 border-b border-border">
+                  <h3 className="heading-xxl text-2xl sm:text-3xl mb-5">
                     From $5,000 to <span className="text-primary">$29,375</span> in one month.
                   </h3>
-                  <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                    A strong CNA program. Too many empty seats. We rebuilt the path from discovery to enrollment—and kept testing what worked.
-                  </p>
-                  <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-7">
+                  <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-0">
                     <div className="rounded-2xl border border-border bg-muted/30 p-4 sm:p-5">
                       <p className="text-2xl sm:text-4xl font-bold tracking-tight text-primary">+487.5%</p>
                       <p className="text-xs sm:text-sm text-muted-foreground mt-2">One-month gross volume growth</p>
@@ -298,36 +325,25 @@ const CnaSchools = () => {
                       <p className="text-xs sm:text-sm text-muted-foreground mt-2">Students enrolling each month</p>
                     </div>
                   </div>
-                  <ul className="grid sm:grid-cols-2 gap-x-5 gap-y-3 text-sm text-muted-foreground mb-7">
-                    {["Conversion-focused website", "Trust and social presence", "Paid campaign testing", "Simpler online enrollment"].map((item) => (
-                      <li key={item} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-primary" aria-hidden="true" />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="text-sm text-muted-foreground leading-relaxed mb-7">
-                    As the school grew, we moved it onto GO ACADEMIX for enrollment, learning, grades, and attendance.
-                  </p>
-                  <div className="flex flex-col items-start gap-4">
-                    <Link to="/blog/cna-school-growth-case-study" className="inline-flex items-center gap-2 font-semibold text-primary border-b-2 border-primary pb-1 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-card">
-                      Read the full case study<ArrowRight className="w-4 h-4" aria-hidden="true" />
-                    </Link>
-                    <Link to="/book-demo" className="text-sm text-muted-foreground underline underline-offset-4 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                      Talk about growing your school
-                    </Link>
                   </div>
-                </div>
-                <figure className="min-w-0">
-                  <div className="rounded-2xl bg-card p-3 sm:p-5 overflow-hidden">
+                  <div className="p-3 sm:p-5 overflow-hidden">
                     <img src={revenueGrowth.url} alt="Client payment dashboard showing $29,375 gross volume, up 487.5% from $5,000 in the previous period" loading="lazy" width="809" height="768" className="w-full h-auto rounded-lg" />
                   </div>
-                  <figcaption className="text-xs text-muted-foreground text-center mt-4 leading-relaxed">
+                  <figcaption className="text-xs text-muted-foreground text-center px-5 pb-5 leading-relaxed">
                     Client payment dashboard · Previous period comparison
                   </figcaption>
+                  <div className="p-5 sm:p-6 border-t border-border space-y-3">
+                  <p className="text-sm text-muted-foreground leading-relaxed ">
+                    A strong CNA program. Too many empty seats. We rebuilt the path from discovery to enrollment—and kept testing what worked.
+                  </p>
+                  <p className="text-sm text-muted-foreground leading-relaxed ">
+                    As the school grew, we moved it onto GO ACADEMIX for enrollment, learning, grades, and attendance.
+                  </p>
+                    <p className="text-xs text-muted-foreground leading-relaxed">These results are from one school's case study, not a guarantee of results for every school.</p>
+                  </div>
                 </figure>
               </div>
-              <p className="text-xs text-muted-foreground mt-8 pt-5 border-t border-border leading-relaxed">These results are from one school's case study, not a guarantee of results for every school.</p>
+
             </div>
           </div>
         </section>
