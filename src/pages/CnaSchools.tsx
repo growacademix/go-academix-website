@@ -30,6 +30,7 @@ import rangeOfMotion from "@/assets/cna-content-range-of-motion.png.asset.json";
 import residentPositions from "@/assets/cna-content-resident-positions.png.asset.json";
 import vitalSigns from "@/assets/cna-content-vital-signs.png.asset.json";
 import revenueGrowth from "@/assets/cna-school-revenue-growth.jpg.asset.json";
+import ownerDashboardShot from "@/assets/new-app-owner-dashboard.webp.asset.json";
 
 const contentExamples = [
   { title: "CNA course content preview", src: contentHero.url, width: 1920, height: 880 },
@@ -205,6 +206,33 @@ const CnaSchools = () => {
                     </article>
                   );
                 })}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="pb-16 lg:pb-24" aria-labelledby="cna-platform-title">
+          <div className="container mx-auto px-6">
+            <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+              <div className="min-w-0">
+                <h2 id="cna-platform-title" className="heading-xxl text-4xl lg:text-5xl mb-5">The Platform</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                  One connected place to run your CNA school—from the first application to course completion. Enrollment, payments, classes, learning, and student records stay together.
+                </p>
+                <ul className="space-y-3 mb-7 text-muted-foreground">
+                  {["See applications, balances, and documents that need attention.", "Keep coursework, attendance, and grades with the student record.", "Give staff and students a clear view of what comes next."].map((item) => (
+                    <li key={item} className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Button asChild variant="outline" className="rounded-full">
+                  <a href="#cna-workflows">Explore the platform<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></a>
+                </Button>
+              </div>
+              <div className="min-w-0 rounded-2xl border border-border bg-card overflow-hidden shadow-sm">
+                <img src={ownerDashboardShot.url} alt="GO ACADEMIX owner dashboard showing payments, applications, documents, and completions needing attention" loading="lazy" className="w-full h-auto" />
               </div>
             </div>
           </div>
