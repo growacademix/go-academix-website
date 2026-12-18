@@ -1,5 +1,12 @@
 # CNA Schools industry page
 
+- [x] Update the ad landing-page headline, school proof, three-part offering, and remove mono tags.
+- [x] Add an anonymous growth results section using the owner's supplied qualitative growth claim.
+- [ ] Expand the case study with the owner's confirmed results and naming preference; awaiting answers.
+- [x] Add the Free CNA School Marketing Guide section.
+- [ ] Install and verify the guide form and its delivery in GoHighLevel; awaiting actual embed code.
+- [x] Check the updated page at 1280px desktop and 390px/320px phone widths.
+
 - [x] Add an Industries navigation menu with a CNA Schools destination on desktop and mobile.
 - [x] Build the CNA Schools page using real product screens and industry-specific workflows.
 - [x] Verify navigation, page metadata, sitemap generation, pre-rendering, and desktop/mobile layouts.
