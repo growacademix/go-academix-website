@@ -4,7 +4,7 @@
 - [x] Verify all content examples and enlargement views at desktop and phone widths.
 - [x] Update the ad landing-page headline, school proof, three-part offering, and remove mono tags.
 - [x] Add an anonymous growth results section using the owner's supplied qualitative growth claim.
-- [ ] Expand the case study with the owner's confirmed results and naming preference; awaiting answers.
+- [x] Expand the anonymous case study using the existing blog's results and link to the full article.
 - [x] Add the Free CNA School Marketing Guide section.
 - [ ] Install and verify the guide form and its delivery in GoHighLevel; awaiting actual embed code.
 - [x] Check the updated page at 1280px desktop and 390px/320px phone widths.

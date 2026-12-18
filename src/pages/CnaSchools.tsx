@@ -269,13 +269,22 @@ const CnaSchools = () => {
           <div className="container mx-auto px-6">
             <div className="max-w-7xl mx-auto rounded-2xl border border-border bg-card p-8 lg:p-12">
               <span className="pill-badge mb-6">Anonymous case study</span>
-              <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl mb-5">A CNA school grew with our growth marketing.</h2>
+              <h2 id="cna-results-title" className="heading-xxl text-3xl lg:text-4xl mb-5">How we grew a CNA school's revenue 487% in one month.</h2>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-8">
-                Our work goes beyond school software. A CNA school we work with grew with our growth marketing support. On your demo, ask how that support could fit your school's goals.
+                An anonymous CNA school came to us with a strong program but not enough students. In one month, its payment dashboard's gross volume went from $5,000 to $29,375. The case study reports that the school now enrolls 18–30 students a month.
               </p>
-              <Button asChild size="lg" variant="outline" className="rounded-full max-w-full h-auto min-h-11 whitespace-normal px-4 sm:px-8 py-3">
-                <Link to="/book-demo">Talk about growing your school<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
-              </Button>
+              <p className="text-muted-foreground leading-relaxed max-w-3xl mb-8">
+                We rebuilt the website around enrollment, strengthened its online presence, tested paid ads, and improved the enrollment flow. As the school grew, we moved it onto GO ACADEMIX for enrollment, learning, grades, and attendance.
+              </p>
+              <p className="text-sm text-muted-foreground mb-8">These results are from one school's case study, not a guarantee of results for every school.</p>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <Button asChild size="lg" className="rounded-full max-w-full h-auto min-h-11 whitespace-normal px-4 sm:px-8 py-3">
+                  <Link to="/blog/cna-school-growth-case-study">Read the full case study<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="rounded-full max-w-full h-auto min-h-11 whitespace-normal px-4 sm:px-8 py-3">
+                  <Link to="/book-demo">Talk about growing your school<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
+                </Button>
+              </div>
             </div>
           </div>
         </section>
