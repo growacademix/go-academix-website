@@ -265,9 +265,9 @@ const CnaSchools = () => {
           </DialogContent>
         </Dialog>
 
-        <section className="pb-24 lg:pb-32" aria-labelledby="cna-results-title">
+        <section className="py-16 lg:py-24 bg-foreground text-background" aria-labelledby="cna-results-title">
           <div className="container mx-auto px-6">
-            <div className="max-w-7xl mx-auto rounded-2xl border border-foreground bg-foreground text-background p-6 sm:p-8 lg:p-12">
+            <div className="max-w-7xl mx-auto">
               <div className="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-14 items-center">
                 <div className="min-w-0">
                   <span className="inline-flex items-center gap-2 rounded-full border border-success/30 bg-success/10 px-3 py-1.5 text-xs font-medium text-success mb-6">
