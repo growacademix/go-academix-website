@@ -163,10 +163,10 @@ const CnaSchools = () => {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <Button asChild size="lg" className="rounded-full px-4 sm:px-8">
+                  <Button asChild size="lg" className="rounded-full px-4 sm:px-8 h-auto min-h-11 py-3 whitespace-normal text-center">
                     <Link to="/book-demo">
                       <Calendar className="mr-2 w-4 h-4" />
-                      Book a 30-min demo
+                      Book a 30-min consultation
                       <ArrowRight className="ml-2 w-4 h-4" />
                     </Link>
                   </Button>
@@ -450,10 +450,10 @@ const CnaSchools = () => {
               <p className="text-lg text-primary-foreground/90 mb-8 max-w-2xl mx-auto">
                 Book a short call and we will walk through your enrollment, classes, payments, and student workflows together.
               </p>
-              <Button asChild size="lg" className="rounded-full px-4 sm:px-8 bg-white text-primary hover:bg-white/90">
+              <Button asChild size="lg" className="rounded-full px-4 sm:px-8 h-auto min-h-11 py-3 whitespace-normal text-center bg-white text-primary hover:bg-white/90">
                 <Link to="/book-demo">
                   <Calendar className="mr-2 w-4 h-4" />
-                  Book a 30-min demo
+                  Book a 30-min consultation
                   <ArrowRight className="ml-2 w-4 h-4" />
                 </Link>
               </Button>
