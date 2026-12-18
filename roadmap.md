@@ -1,3 +1,9 @@
+# CNA Schools industry page
+
+- [x] Add an Industries navigation menu with a CNA Schools destination on desktop and mobile.
+- [x] Build the CNA Schools page using real product screens and industry-specific workflows.
+- [x] Verify navigation, page metadata, sitemap generation, pre-rendering, and desktop/mobile layouts.
+
 # Marketing website cleanup
 
 - [x] Confirm application routes and school-course links are absent; keep Login pointing to the external app.

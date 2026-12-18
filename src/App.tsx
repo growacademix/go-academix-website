@@ -14,6 +14,7 @@ import BlogPost from "./pages/BlogPost";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import Support from "./pages/Support";
+import CnaSchools from "./pages/CnaSchools";
 import LoginRedirect from "./pages/LoginRedirect";
 import { ScrollToTop } from "./components/ScrollToTop";
 
@@ -42,6 +43,7 @@ export const AppRoutes = () => (
       <Route path="/privacy" element={<Privacy />} />
       <Route path="/terms" element={<Terms />} />
       <Route path="/support" element={<Support />} />
+      <Route path="/industries/cna-schools" element={<CnaSchools />} />
       <Route path="/login" element={<LoginRedirect />} />
       {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
       <Route path="*" element={<NotFound />} />

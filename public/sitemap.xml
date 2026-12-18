@@ -41,6 +41,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://goacademix.com/industries/cna-schools</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://goacademix.com/blog/cna-school-growth-case-study</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
