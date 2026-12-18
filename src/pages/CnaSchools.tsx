@@ -137,9 +137,9 @@ const CnaSchools = () => {
                   Hi! We’re Jocelyn and Connor.
                 </h1>
 
-                <figure className="min-w-0 lg:hidden">
+                <figure className="min-w-0 lg:hidden max-w-sm mx-auto">
                   <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
-                    <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full h-auto" />
+                    <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full aspect-[16/10] object-cover object-[center_20%]" />
                   </div>
                   <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
                 </figure>
@@ -178,9 +178,9 @@ const CnaSchools = () => {
                 </p>
               </div>
 
-              <figure className="hidden lg:block min-w-0">
+              <figure className="hidden lg:block min-w-0 w-full max-w-md justify-self-center">
                 <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
-                  <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full h-auto" />
+                  <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full aspect-[16/10] object-cover object-[center_20%]" />
                 </div>
                 <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
               </figure>
