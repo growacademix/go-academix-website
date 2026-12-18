@@ -1,5 +1,7 @@
 # CNA Schools industry page
 
+- [x] Add the six supplied CNA course content examples with click-to-enlarge views.
+- [x] Verify all content examples and enlargement views at desktop and phone widths.
 - [x] Update the ad landing-page headline, school proof, three-part offering, and remove mono tags.
 - [x] Add an anonymous growth results section using the owner's supplied qualitative growth claim.
 - [ ] Expand the case study with the owner's confirmed results and naming preference; awaiting answers.

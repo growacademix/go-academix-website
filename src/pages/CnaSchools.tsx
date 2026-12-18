@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
@@ -12,6 +13,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
@@ -19,6 +21,21 @@ import enrollmentsShot from "@/assets/new-app-enrollments.png.asset.json";
 import studentPortalShot from "@/assets/new-app-student-portal.webp.asset.json";
 import ahctLogo from "@/assets/ahct-logo.webp.asset.json";
 import inspireLogo from "@/assets/inspire-cna-logo.webp.asset.json";
+import contentHero from "@/assets/cna-content-hero.png.asset.json";
+import heartDiagram from "@/assets/cna-content-heart-diagram.png.asset.json";
+import pressureInjury from "@/assets/cna-content-pressure-injury-stages.png.asset.json";
+import rangeOfMotion from "@/assets/cna-content-range-of-motion.png.asset.json";
+import residentPositions from "@/assets/cna-content-resident-positions.png.asset.json";
+import vitalSigns from "@/assets/cna-content-vital-signs.png.asset.json";
+
+const contentExamples = [
+  { title: "CNA course content preview", src: contentHero.url, width: 1920, height: 880 },
+  { title: "The heart and how blood flows", src: heartDiagram.url, width: 1500, height: 1000 },
+  { title: "Pressure injury stages", src: pressureInjury.url, width: 1500, height: 1000 },
+  { title: "Range of motion", src: rangeOfMotion.url, width: 1500, height: 1000 },
+  { title: "Resident positions", src: residentPositions.url, width: 1500, height: 1000 },
+  { title: "Vital signs", src: vitalSigns.url, width: 1500, height: 1000 },
+];
 
 const waysWeHelp = [
   {
@@ -85,6 +102,7 @@ const journeySteps = [
 ];
 
 const CnaSchools = () => {
+  const [openExample, setOpenExample] = useState<number | null>(null);
   return (
     <div className="min-h-screen">
       <Seo
@@ -187,6 +205,65 @@ const CnaSchools = () => {
             </div>
           </div>
         </section>
+
+        <section className="pb-24 lg:pb-32" aria-labelledby="cna-content-title">
+          <div className="container mx-auto px-6">
+            <div className="max-w-7xl mx-auto">
+              <div className="text-center max-w-3xl mx-auto mb-12">
+                <span className="pill-badge mb-6">Optional CNA content add-on</span>
+                <h2 id="cna-content-title" className="heading-xxl text-3xl sm:text-4xl lg:text-5xl mb-6">
+                  A look inside our CNA course content.
+                </h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  These are examples of the CNA course content we build and sell for CNA schools. Explore the illustrated lessons below, then ask about adding the content to your program.
+                </p>
+                <p className="text-sm text-muted-foreground mt-4">Select any example to take a closer look.</p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setOpenExample(0)}
+                aria-label="Enlarge CNA course content preview"
+                className="block w-full rounded-2xl border border-border overflow-hidden bg-card shadow-sm mb-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              >
+                <img src={contentHero.url} alt="CNA course content preview" width={1920} height={880} loading="lazy" className="w-full h-auto" />
+              </button>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {contentExamples.slice(1).map((example, index) => (
+                  <button
+                    key={example.title}
+                    type="button"
+                    onClick={() => setOpenExample(index + 1)}
+                    aria-label={`Enlarge ${example.title}`}
+                    className="text-left rounded-2xl border border-border overflow-hidden bg-card shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 hover:border-primary/40 transition-colors"
+                  >
+                    <img src={example.src} alt={example.title} width={example.width} height={example.height} loading="lazy" className="w-full h-auto" />
+                    <div className="p-5 border-t border-border">
+                      <h3 className="font-semibold">{example.title}</h3>
+                      <span className="text-sm text-primary mt-2 inline-block">View example <ArrowRight className="inline w-4 h-4 ml-1" aria-hidden="true" /></span>
+                    </div>
+                  </button>
+                ))}
+              </div>
+              <div className="text-center mt-10">
+                <Button asChild size="lg" variant="outline" className="rounded-full px-4 sm:px-8">
+                  <Link to="/book-demo">Ask about CNA content<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <Dialog open={openExample !== null} onOpenChange={(open) => !open && setOpenExample(null)}>
+          <DialogContent className="w-[calc(100%-2rem)] max-w-6xl max-h-[90vh] overflow-y-auto p-4 sm:p-6 rounded-2xl">
+            {openExample !== null && (
+              <>
+                <DialogTitle className="pr-8">{contentExamples[openExample].title}</DialogTitle>
+                <DialogDescription>Example from the optional GO ACADEMIX CNA course content add-on.</DialogDescription>
+                <img src={contentExamples[openExample].src} alt={contentExamples[openExample].title} className="w-full max-h-[70vh] object-contain" />
+              </>
+            )}
+          </DialogContent>
+        </Dialog>
 
         <section className="pb-24 lg:pb-32" aria-labelledby="cna-results-title">
           <div className="container mx-auto px-6">
