@@ -51,14 +51,17 @@ const ServiceBooks = ({ filled }: { filled: number }) => (
 const waysWeHelp = [
   {
     title: "The Platform",
+    summary: "One place to run enrollment, payments, classes, and student records.",
     description: "Bring enrollment, payments, classes, learning, and student records together. Give your team one place to run the school instead of juggling spreadsheets.",
   },
   {
     title: "Ready-to-teach CNA course content",
+    summary: "Optional course content built by GO ACADEMIX for your CNA program.",
     description: "Add CNA course content built by GO ACADEMIX to support your program. Available as an optional add-on alongside the platform.",
   },
   {
     title: "Growth marketing",
+    summary: "Help filling your classes from our sister team, GROW ACADEMIX.",
     description: "Get help attracting prospective students from our sister team, GROW ACADEMIX. Connect the work of filling your classes with the tools to run them.",
   },
 ];
@@ -137,7 +140,20 @@ const CnaSchools = () => {
                 <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
                   We operate a school that trains <span className="font-semibold text-foreground">1,000+ CNA students per year.</span> We built the support organization we wish we had when we were starting out.
                 </p>
-                <p className="text-xl font-semibold text-foreground">These are the three ways we help.</p>
+                <div className="space-y-4">
+                  <p className="text-xl font-semibold text-foreground">Three ways we help your school:</p>
+                  <ol aria-label="Three ways we help your school" className="space-y-4">
+                    {waysWeHelp.map((way, index) => (
+                      <li key={way.title} className="flex items-start gap-3">
+                        <div className="shrink-0 [&_svg]:w-10 [&_svg]:h-10"><ServiceBooks filled={index + 1} /></div>
+                        <div className="min-w-0">
+                          <p className="font-semibold text-foreground">{index + 1}. {way.title}</p>
+                          <p className="text-sm text-muted-foreground leading-relaxed">{way.summary}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
 
                 <div className="flex flex-col sm:flex-row gap-3">
                   <Button asChild size="lg" className="rounded-full px-4 sm:px-8">
