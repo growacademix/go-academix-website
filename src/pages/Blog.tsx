@@ -10,8 +10,8 @@ const Blog = () => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="Blog | GO ACADEMIX — Allied Health School Operations"
-        description="Playbooks, buyer guides, and compliance tips for allied health school owners. Written by the team behind GO ACADEMIX."
+        title="Blog | GO ACADEMIX — Healthcare School Operations"
+        description="Playbooks, buyer guides, and compliance tips for healthcare school owners. Written by the team behind GO ACADEMIX."
         path="/blog"
       />
       <Header />
@@ -22,7 +22,7 @@ const Blog = () => {
               The Journal
             </p>
             <h1 className="text-4xl md:text-5xl font-semibold tracking-tight mb-4">
-              Notes from running an allied health school
+              Notes from running a healthcare school
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl">
               Operations, compliance, and software takes from the team behind
@@ -61,7 +61,7 @@ const Blog = () => {
                 Need help with your CNA school?
               </h2>
               <p className="text-muted-foreground mb-6">
-                We run an allied health school ourselves, so we understand what it
+                We run a healthcare school ourselves, so we understand what it
                 takes to start, market, and operate a profitable program. Book a
                 free consultation and we will point you in the right direction.
               </p>

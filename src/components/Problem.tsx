@@ -34,7 +34,7 @@ export const Problem = () => {
           </span>
 
           <h2 className="heading-xxl text-4xl lg:text-6xl mt-6 mb-6">
-            Running an Allied Health school shouldn't feel like duct-taping software together.
+            Running a Healthcare school shouldn't feel like duct-taping software together.
           </h2>
 
           <p className="text-lg text-muted-foreground">

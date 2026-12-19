@@ -26,7 +26,7 @@ export const blogPosts: BlogPost[] = [
     author: "Jocelyn Powell",
     category: "Case Study",
     keywords:
-      "CNA school revenue growth, grow CNA school revenue, CNA school growth case study, CNA school enrollment, allied health school marketing, CNA school paid ads, increase CNA enrollment",
+      "CNA school revenue growth, grow CNA school revenue, CNA school growth case study, CNA school enrollment, healthcare school marketing, CNA school paid ads, increase CNA enrollment",
     content: `
 ## Where they started
 
@@ -82,13 +82,13 @@ The schools that keep growing are the ones that keep adjusting. Keep testing, ke
     slug: "marketing-your-cna-school",
     title: "How to Do Marketing for Your CNA School",
     description:
-      "A practical marketing playbook for CNA and allied health schools: local SEO, reviews, a converting website, and an enrollment page that works while you sleep.",
+      "A practical marketing playbook for CNA and healthcare schools: local SEO, reviews, a converting website, and an enrollment page that works while you sleep.",
     date: "2026-07-17",
     readTime: "9 min read",
     author: "Jocelyn Powell",
     category: "Marketing",
     keywords:
-      "CNA school marketing, allied health school local SEO, Google Business Profile for schools, CNA school website, online enrollment for CNA school",
+      "CNA school marketing, healthcare school local SEO, Google Business Profile for schools, CNA school website, online enrollment for CNA school",
     content: `
 ## Most CNA schools do not have a marketing problem. They have a trust problem.
 
@@ -208,7 +208,7 @@ If you want to see how GO ACADEMIX handles the enrollment piece, book a demo and
     `,
     cta: {
       headline: "Need help marketing your CNA school?",
-      body: "We run an allied health school ourselves, so we understand the marketing challenges school owners face. Book a free consultation and we will walk through what is working for us.",
+      body: "We run a healthcare school ourselves, so we understand the marketing challenges school owners face. Book a free consultation and we will walk through what is working for us.",
       button: "Book a marketing consultation",
     },
   },
@@ -216,7 +216,7 @@ If you want to see how GO ACADEMIX handles the enrollment piece, book a demo and
     slug: "paid-marketing-strategies-for-cna-schools",
     title: "Best Paid Marketing Strategies for CNA Schools",
     description:
-      "A practical guide to paid marketing for CNA and allied health schools. Start with a $200 test budget per channel across 3-5 channels, then scale what actually enrolls students.",
+      "A practical guide to paid marketing for CNA and healthcare schools. Start with a $200 test budget per channel across 3-5 channels, then scale what actually enrolls students.",
     date: "2026-07-17",
     readTime: "10 min read",
     author: "Jocelyn Powell",
@@ -403,7 +403,7 @@ Start small, measure honestly, and scale the one that enrolls students. If you w
     `,
     cta: {
       headline: "Need help marketing your CNA school?",
-      body: "We run an allied health school ourselves, so we understand the marketing challenges school owners face. Book a free consultation and we will walk through what is working for us.",
+      body: "We run a healthcare school ourselves, so we understand the marketing challenges school owners face. Book a free consultation and we will walk through what is working for us.",
       button: "Book a marketing consultation",
     },
   },
@@ -584,11 +584,11 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Kansas takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for allied health school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
-      body: "We have opened and run an allied health school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
+      body: "We have opened and run a healthcare school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
       button: "Book a startup consultation",
     },
   },
@@ -770,11 +770,11 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Colorado takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for allied health school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
-      body: "We have opened and run an allied health school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
+      body: "We have opened and run a healthcare school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
       button: "Book a startup consultation",
     },
   },
@@ -956,11 +956,11 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Texas takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for allied health school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
-      body: "We have opened and run an allied health school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
+      body: "We have opened and run a healthcare school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
       button: "Book a startup consultation",
     },
   },
@@ -1142,11 +1142,11 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Oklahoma takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for allied health school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
-      body: "We have opened and run an allied health school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
+      body: "We have opened and run a healthcare school ourselves, so we know how overwhelming the startup process can feel. Book a free consultation and we will answer your questions about approvals, curriculum, and operations.",
       button: "Book a startup consultation",
     },
   },
@@ -1160,7 +1160,7 @@ At GO ACADEMIX, we built a platform specifically for allied health school owners
     author: "Jocelyn Powell",
     category: "Curriculum",
     keywords:
-      "CNA curriculum, how to build CNA content, CNA lesson plans, state CNA training requirements, allied health curriculum, CNA program content",
+      "CNA curriculum, how to build CNA content, CNA lesson plans, state CNA training requirements, healthcare curriculum, CNA program content",
     content: `
 ## Legal disclaimer
 

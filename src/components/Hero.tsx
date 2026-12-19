@@ -12,7 +12,7 @@ export const Hero = () => {
           <div className="space-y-8">
             <span className="pill-badge">
               <span className="pill-dot" />
-              Built with Allied Health school owners
+              Built with Healthcare school owners
             </span>
 
             <h1 className="heading-xxl text-5xl lg:text-7xl">

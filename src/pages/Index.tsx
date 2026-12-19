@@ -12,8 +12,8 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="GO ACADEMIX - The Future of Allied Health Certificate Learning"
-        description="One platform for Allied Health schools. Enrollment, compliance, learning, and reporting in a single place, built by school owners who get it."
+        title="GO ACADEMIX - The Future of Healthcare Certificate Learning"
+        description="One platform for Healthcare schools. Enrollment, compliance, learning, and reporting in a single place, built by school owners who get it."
         path="/"
       />
       <Header />

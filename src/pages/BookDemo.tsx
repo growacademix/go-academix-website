@@ -16,7 +16,7 @@ export const BookDemo = () => {
     <div className="min-h-screen flex flex-col">
       <Seo
         title="Book a Demo | GO ACADEMIX"
-        description="Pick a time for a live walkthrough of GO ACADEMIX and see enrollment, payments, learning, and compliance reporting for your Allied Health school."
+        description="Pick a time for a live walkthrough of GO ACADEMIX and see enrollment, payments, learning, and compliance reporting for your Healthcare school."
         path="/book-demo"
       />
       <Header />

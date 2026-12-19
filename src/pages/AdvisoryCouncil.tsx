@@ -59,7 +59,7 @@ export const AdvisoryCouncil = () => {
     <div className="min-h-screen">
       <Seo
         title="Founding Advisory Council | GO ACADEMIX"
-        description="Join the GO ACADEMIX Advisory Council: explore the live platform and share feedback on tools built for Allied Health school owners."
+        description="Join the GO ACADEMIX Advisory Council: explore the live platform and share feedback on tools built for Healthcare school owners."
         path="/advisorycouncil"
       />
       <Header />
@@ -105,7 +105,7 @@ export const AdvisoryCouncil = () => {
 
               <h1 className="text-4xl lg:text-5xl font-bold leading-tight mb-6">
                 Shape the Future of{" "}
-                <span className="text-primary">Allied Health Certificate Learning</span>
+                <span className="text-primary">Healthcare Certificate Learning</span>
               </h1>
 
               <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-8">

@@ -138,7 +138,7 @@ const BlogPost = () => {
                 </h2>
                 <p className="text-muted-foreground">
                   {post.cta?.body ??
-                    "We run an allied health school ourselves, so we understand the challenges school owners face. Book a free consultation and we will walk through what is working for us."}
+                    "We run a healthcare school ourselves, so we understand the challenges school owners face. Book a free consultation and we will walk through what is working for us."}
                 </p>
               </div>
               <Button asChild className="rounded-full shrink-0">
