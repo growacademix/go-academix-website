@@ -399,7 +399,7 @@ const CnaSchools = () => {
                 The moving parts of your CNA program, <span className="text-primary">in one place.</span>
               </h2>
               <p className="text-lg text-muted-foreground">
-                Stop passing the same student information between separate tools. GO ACADEMIX connects the work your team already does every day.
+                For most healthcare schools, connecting student information across tools can simplify daily work. GO ACADEMIX brings that work into one place.
               </p>
             </div>
 

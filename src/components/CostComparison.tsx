@@ -47,7 +47,7 @@ export const CostComparison = () => {
         <div className="max-w-6xl mx-auto">
       <div className="text-center mb-12">
         <h2 className="heading-xxl text-4xl lg:text-5xl mb-4">
-          The systems you juggle today vs. <span className="text-primary">GO ACADEMIX</span>
+          The systems most healthcare schools juggle vs. <span className="text-primary">GO ACADEMIX</span>
         </h2>
         <p className="text-muted-foreground max-w-2xl mx-auto">
           Toggle the tools your school uses. The real win is replacing them with one software platform so your team can focus on students.
@@ -58,9 +58,9 @@ export const CostComparison = () => {
         {/* Today */}
         <div className="bg-[hsl(48,33%,97%)] rounded-2xl border border-border p-7 flex flex-col shadow-sm">
           <div className="mb-6">
-            <p className="text-sm font-medium text-muted-foreground mb-2">Your current tools</p>
+            <p className="text-sm font-medium text-muted-foreground mb-2">Common school tools</p>
             <h4 className="text-2xl font-semibold tracking-tight">
-              You run <span className="text-primary">{activeCount}</span> separate systems
+              Selected: <span className="text-primary">{activeCount}</span> separate systems
             </h4>
             <p className="text-sm text-muted-foreground mt-1">Each one needs its own login, data entry, and reconciliation.</p>
           </div>

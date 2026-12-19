@@ -2,22 +2,22 @@ import { AlertCircle, Puzzle, Receipt, ClipboardCheck, Users } from "lucide-reac
 
 const painPoints = [
   {
-    title: "Your tools don't talk to each other",
+    title: "Most healthcare schools juggle tools that don't talk to each other",
     body: "A student enrolls in one system, gets set up in another, and is tracked for compliance in a third. Everything is re-typed by hand.",
     icon: Puzzle,
   },
   {
-    title: "You're paying for way too much software",
+    title: "Software costs add up for most healthcare schools",
     body: "An LMS built for universities, a SIS that was old ten years ago, plus scheduling and reporting add-ons. The bills add up fast.",
     icon: Receipt,
   },
   {
-    title: "Compliance eats your week",
+    title: "Compliance takes time away from students",
     body: "State reports, clinical hours, immunizations, background checks. All living in binders, PDFs, and someone's memory.",
     icon: ClipboardCheck,
   },
   {
-    title: "Students slip through the cracks",
+    title: "Scattered records make student progress harder to track",
     body: "Without one view of a student, it's hard to catch who's falling behind until it's too late. Re-enrolling them is even harder.",
     icon: Users,
   },
@@ -34,7 +34,7 @@ export const Problem = () => {
           </span>
 
           <h2 className="heading-xxl text-4xl lg:text-6xl mt-6 mb-6">
-            Running a Healthcare school shouldn't feel like duct-taping software together.
+            Most healthcare schools need connected tools, not more software to juggle.
           </h2>
 
           <p className="text-lg text-muted-foreground">
