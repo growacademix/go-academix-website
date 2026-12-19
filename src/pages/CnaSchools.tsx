@@ -51,8 +51,8 @@ const ServiceBooks = ({ filled }: { filled: number }) => (
 const waysWeHelp = [
   {
     title: "The enrollment, compliance and learning management platform",
-    summary: "One place to run enrollment, payments, classes, and student records.",
-    description: "Bring enrollment, payments, classes, learning, and student records together. Give your team one place to run the school instead of juggling spreadsheets.",
+    summary: "Live enrollment, payments, sponsors, grades, attendance, requirements tracking, learning management, and custom forms per program.",
+    description: "Bring enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program together. Give your team one place to run the school instead of juggling spreadsheets.",
   },
   {
     title: "Ready-to-teach CNA course content",
@@ -71,7 +71,7 @@ const workflows = [
     icon: ClipboardList,
     title: "Enrollment & registration",
     description:
-      "Publish your programs, let students choose a cohort, and reuse registration forms without re-entering their information.",
+      "Publish your programs, let students choose a cohort, and create custom enrollment forms for each program.",
   },
   {
     icon: CreditCard,
@@ -195,10 +195,10 @@ const CnaSchools = () => {
                   <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">The enrollment, compliance and learning management platform</h2>
                 </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                  One connected place to run your CNA school—from the first application to course completion. Enrollment, payments, classes, learning, and student records stay together.
+                  Live today: enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program. One connected place to run your CNA school—from the first application to program completion.
                 </p>
                 <ul className="space-y-3 mb-7 text-muted-foreground">
-                  {["See applications, balances, and documents that need attention.", "Keep coursework, attendance, and grades with the student record.", "Give staff and students a clear view of what comes next."].map((item) => (
+                  {["Keep enrollment, payments, and sponsors together.", "Track coursework, attendance, grades, and program requirements.", "Create custom enrollment forms for each program."].map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden="true" />
                       <span>{item}</span>

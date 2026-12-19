@@ -20,7 +20,7 @@ const shots = [
   { src: enrollmentPageShot.url, title: "Branded Enrollment Page", caption: "The public page students see: browse programs, pick a cohort, and pay online." },
   { src: paymentsShot.url, title: "Payments, Financing & Sponsors", caption: "Tuition, deposits, balances, loan options via Fortify Education, and sponsor billing in one place." },
   { src: classesShot.url, title: "Classes", caption: "Every class, its dates, teacher and open seats in one list." },
-  { src: formsShot.url, title: "Registration Forms", caption: "Build a registration form once and reuse it across classes." },
+  { src: formsShot.url, title: "Registration Forms", caption: "Create custom enrollment forms for each program." },
   { src: ownerDashboardShot.url, title: "Owner Dashboard", caption: "See what needs attention today: payments, applications, documents and completions." },
   { src: classCalendarShot.url, title: "Class Calendar", caption: "Every class session across the month, filterable by teacher and class." },
   { src: learningContentShot.url, title: "Learning Content", caption: "Build coursework week by week with pages, videos, quizzes and skills logs." },
@@ -66,7 +66,7 @@ export const Solution = () => {
           </h2>
 
           <p className="text-lg text-muted-foreground">
-            These are real screens from GO ACADEMIX. The same ones our school and Inspire CNA use every day. Enrollment, payments, learning, and certificates all connect to the same student record. No roadmap promises, just tools you can use from your first login.
+            Live today: enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program. These are real screens from GO ACADEMIX—the same platform our school and Inspire CNA use every day.
           </p>
         </div>
 
@@ -134,12 +134,6 @@ export const Solution = () => {
               </button>
             ))}
           </div>
-        </div>
-
-        <div className="mb-16 max-w-4xl mx-auto p-5 rounded-2xl border border-border bg-card">
-          <p className="text-sm text-muted-foreground">
-            <span className="font-semibold text-foreground">On the roadmap:</span> automated compliance workflows, advanced state reporting, scheduling, and alumni/career pathways. Already in development with feedback from our partner schools.
-          </p>
         </div>
 
         <Dialog open={open !== null} onOpenChange={(o) => !o && setOpen(null)}>

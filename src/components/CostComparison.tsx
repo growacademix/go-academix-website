@@ -18,13 +18,13 @@ const TODAY_TOOLS: ToolItem[] = [
 
 const GO_INCLUDES = [
   "Enrollment",
-  "Sponsor tracking",
   "Payments",
-  "Loan options via Fortify Education",
-  "Learning management",
-  "Certificate tracking",
-  "Attendance",
+  "Sponsors",
   "Grades",
+  "Attendance",
+  "Program requirements tracking",
+  "Learning management",
+  "Custom enrollment forms per program",
 ];
 
 export const CostComparison = () => {
@@ -111,7 +111,7 @@ export const CostComparison = () => {
           <div className="mb-6">
             <div className="mono-label text-primary mb-2">/ Go_academix &nbsp;·&nbsp; one_platform</div>
             <h4 className="text-2xl font-semibold tracking-tight">One platform, one student record</h4>
-            <p className="text-sm text-muted-foreground mt-1">Everything below, connected from enrollment to certificate.</p>
+            <p className="text-sm text-muted-foreground mt-1">Live today, connected from enrollment to program completion.</p>
           </div>
 
           <ul className="space-y-3 flex-1">
@@ -147,7 +147,7 @@ export const CostComparison = () => {
           </div>
         </div>
         <div className="text-sm md:text-right md:max-w-xs text-white/80 shrink-0">
-          Fewer logins, less re-entry, and one place to see every student from enrollment to certificate.
+          Fewer logins, less re-entry, and one place to see every student from enrollment to program completion.
         </div>
       </div>
       </div>

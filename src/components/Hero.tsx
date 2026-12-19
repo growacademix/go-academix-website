@@ -21,7 +21,7 @@ export const Hero = () => {
             </h1>
 
             <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-              Enrollment, payments, learning, and compliance live in separate tools that don't talk. So your team re-enters the same data three times. We built GO ACADEMIX at our own school. One platform, one student record, one place to run things.
+              Run enrollment, payments, sponsors, grades, attendance, program requirements tracking, and learning management in one platform—with custom enrollment forms for each program. Built at our own school and live today, so your team can focus on students instead of re-entering data.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3">
