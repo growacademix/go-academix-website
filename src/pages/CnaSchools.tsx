@@ -141,7 +141,6 @@ const CnaSchools = () => {
                   <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
                     <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full aspect-[16/10] object-cover object-[center_20%]" />
                   </div>
-                  <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
                 </figure>
 
                 <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
@@ -182,7 +181,6 @@ const CnaSchools = () => {
                 <div className="rounded-2xl border border-border overflow-hidden bg-card shadow-sm">
                   <img src={foundersPhoto.url} alt="Connor and Jocelyn Powell, co-founders of GO ACADEMIX" className="w-full aspect-[16/10] object-cover object-[center_20%]" />
                 </div>
-                <figcaption className="mt-4 text-sm text-muted-foreground text-center">Jocelyn &amp; Connor Powell · GO ACADEMIX founders</figcaption>
               </figure>
             </div>
           </div>
