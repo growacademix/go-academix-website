@@ -10,13 +10,13 @@ import foundersPhoto from "@/assets/connor-jocelyn-2025.webp.asset.json";
 const benefits = [
   {
     icon: Sparkles,
-    title: "A Live Platform",
+    title: "A Live Software Platform",
     description: "Explore the tools our school uses every day, from enrollment and payments to learning management.",
   },
   {
     icon: MessageSquare,
     title: "Direct Input",
-    description: "Share feedback on the live platform and the workflows that matter to your school.",
+    description: "Share feedback on the live software platform and the workflows that matter to your school.",
   },
   {
     icon: CheckCircle2,
@@ -29,7 +29,7 @@ const expectations = [
   {
     icon: Calendar,
     title: "30-Minute Demo",
-    description: "Start with a single 30-minute demo to see the live platform and share your initial thoughts.",
+    description: "Start with a single 30-minute demo to see the live software platform and share your initial thoughts.",
     href: "/book-demo",
   },
   {
@@ -59,7 +59,7 @@ export const AdvisoryCouncil = () => {
     <div className="min-h-screen">
       <Seo
         title="Founding Advisory Council | GO ACADEMIX"
-        description="Join the GO ACADEMIX Advisory Council: explore the live platform and share feedback on tools built for Healthcare school owners."
+        description="Join the GO ACADEMIX Advisory Council: explore the live software platform and share feedback on tools built for Healthcare school owners."
         path="/advisorycouncil"
       />
       <Header />
@@ -76,7 +76,7 @@ export const AdvisoryCouncil = () => {
                     Over the past 15 years, we have used several different platforms for learning management and enrollment. Unfortunately, we have never found one that truly fit the needs of schools like ours. Most systems seem to be some combination of too expensive, overly complicated, inefficient, or designed for traditional colleges rather than vocational healthcare training programs.
                   </p>
                   <p className="text-lg text-foreground leading-relaxed font-medium">
-                    So we decided to build our own solution. GO ACADEMIX is live today, combining enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program into a single platform designed specifically for private, for-profit healthcare training schools.
+                    So we decided to build our own solution. GO ACADEMIX is live today, combining enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program into a single software platform designed specifically for private, for-profit healthcare training schools.
                   </p>
                 </div>
               </div>

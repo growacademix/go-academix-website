@@ -166,7 +166,7 @@ This is where a lot of schools lose people. A student decides to enroll, then th
 
 An online enrollment page fixes that. It lets a student pick their class, fill out their information, sign agreements, and pay a deposit all in one sitting. No printing. No back and forth. No waiting.
 
-At GO ACADEMIX, we give every school a branded enrollment page that connects directly to the same system that handles payments, attendance, and certificates. Here is what it looks like in our platform.
+At GO ACADEMIX, we give every school a branded enrollment page that connects directly to the same system that handles payments, attendance, and certificates. Here is what it looks like in our software platform.
 
 ![GO ACADEMIX branded online enrollment page where students select a class, enter their details, and pay in one flow](ENROLLMENT_SCREENSHOT)
 
@@ -584,7 +584,7 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Kansas takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a software platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
@@ -770,7 +770,7 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Colorado takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a software platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
@@ -956,7 +956,7 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Texas takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a software platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
@@ -1142,7 +1142,7 @@ This guide is based on publicly available information and our own experience run
 
 Starting a CNA school in Oklahoma takes work, but the hardest part is not the curriculum. It is keeping enrollment, attendance, grades, payments, and state reporting organized once students start showing up.
 
-At GO ACADEMIX, we built a platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
+At GO ACADEMIX, we built a software platform specifically for healthcare school owners. If you want to see how we handle enrollment, student records, and certificates in one place, book a demo and we will walk through it together.
     `,
     cta: {
       headline: "Need help starting your CNA school?",
@@ -1225,9 +1225,9 @@ Publishers like Hartman, Prentice Hall, and Pearson sell CNA textbooks with inst
 
 Some school owners want full ownership of their content, especially if they plan to scale to multiple states or sell the school later. This means an RN or experienced educator writing every lesson, every quiz, every skills breakdown, and keeping it updated as state rules change. Expect this to take three to six months of serious work and ongoing maintenance every year.
 
-### Option 3: Use a platform that already includes CNA content
+### Option 3: Use a software platform that already includes CNA content
 
-If you are starting a school and do not want to write curriculum at all, you can start with a platform that has content built in and adapt it to your state.
+If you are starting a school and do not want to write curriculum at all, you can start with a software platform that has content built in and adapt it to your state.
 
 ## If you are starting a CNA school, GO ACADEMIX can host the enrollment page and the content
 
@@ -1237,7 +1237,7 @@ We built GO ACADEMIX because we ran into every one of these problems at our own 
 
 **A student portal with prebuilt CNA content.** If you do not want to write your own curriculum, our student portal comes loaded with CNA lessons, quizzes, and a skills framework you can adapt to your state's hour requirements and testing vendor. You still need to submit your program for state approval and confirm it matches your state's rules, but you are not starting from a blank page.
 
-You can also bring your own content if you already have it. The platform does not force you into ours.
+You can also bring your own content if you already have it. The software platform does not force you into ours.
 
 ## The honest bottom line
 

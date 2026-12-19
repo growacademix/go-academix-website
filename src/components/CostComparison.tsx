@@ -50,7 +50,7 @@ export const CostComparison = () => {
           The systems you juggle today vs. <span className="text-primary">GO ACADEMIX</span>
         </h2>
         <p className="text-muted-foreground max-w-2xl mx-auto">
-          Toggle the tools your school uses. The real win is replacing them with one platform so your team can focus on students.
+          Toggle the tools your school uses. The real win is replacing them with one software platform so your team can focus on students.
         </p>
       </div>
 
@@ -109,7 +109,7 @@ export const CostComparison = () => {
         <div className="bg-primary/[0.08] rounded-2xl border border-primary/30 p-7 flex flex-col shadow-sm shadow-primary/5">
           <div className="mb-6">
             <p className="text-sm font-medium text-primary mb-2">GO ACADEMIX</p>
-            <h4 className="text-2xl font-semibold tracking-tight">One platform, one student record</h4>
+            <h4 className="text-2xl font-semibold tracking-tight">One software platform, one student record</h4>
             <p className="text-sm text-muted-foreground mt-1">Live today, connected from enrollment to program completion.</p>
           </div>
 
@@ -130,7 +130,7 @@ export const CostComparison = () => {
             </div>
             <div className="text-4xl lg:text-5xl font-bold text-primary tabular-nums tracking-tight">
               1
-              <span className="text-sm font-normal text-muted-foreground ml-1">platform</span>
+              <span className="text-sm font-normal text-muted-foreground ml-1">software platform</span>
             </div>
           </div>
         </div>
@@ -140,7 +140,7 @@ export const CostComparison = () => {
       <div className="mt-5 rounded-2xl p-8 surface-gradient-ink flex flex-col md:flex-row md:items-center md:justify-between gap-5 shadow-lg shadow-foreground/5">
         <div className="md:max-w-xl">
           <div className="text-xl lg:text-2xl font-semibold leading-snug tracking-tight">
-            Replace {activeCount} disconnected tools with one platform so your team can focus on students, not software.
+            Replace {activeCount} disconnected tools with one software platform so your team can focus on students, not software.
           </div>
         </div>
         <div className="text-sm md:text-right md:max-w-xs text-white/80 shrink-0">

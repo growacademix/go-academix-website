@@ -16,12 +16,12 @@ export const Hero = () => {
             </span>
 
             <h1 className="heading-xxl text-5xl lg:text-7xl">
-              One platform for your whole school.{" "}
+              One software platform for your whole school.{" "}
               <span className="text-primary">Finally.</span>
             </h1>
 
             <p className="text-lg text-muted-foreground leading-relaxed max-w-xl">
-              Run enrollment, payments, sponsors, grades, attendance, program requirements tracking, and learning management in one platform—with custom enrollment forms for each program. Built at our own school and live today, so your team can focus on students instead of re-entering data.
+              Run enrollment, payments, sponsors, grades, attendance, program requirements tracking, and learning management in one software platform—with custom enrollment forms for each program. Built at our own school and live today, so your team can focus on students instead of re-entering data.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3">

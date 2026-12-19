@@ -50,14 +50,14 @@ const ServiceBooks = ({ filled }: { filled: number }) => (
 
 const waysWeHelp = [
   {
-    title: "The enrollment, compliance and learning management platform",
+    title: "The enrollment, compliance and learning management software platform",
     summary: "Live enrollment, payments, sponsors, grades, attendance, requirements tracking, learning management, and custom forms per program.",
     description: "Bring enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program together. Give your team one place to run the school instead of juggling spreadsheets.",
   },
   {
     title: "Ready-to-teach CNA course content",
     summary: "Optional course content built by GO ACADEMIX for your CNA program.",
-    description: "Add CNA course content built by GO ACADEMIX to support your program. Available as an optional add-on alongside the platform.",
+    description: "Add CNA course content built by GO ACADEMIX to support your program. Available as an optional add-on alongside the software platform.",
   },
   {
     title: "Growth marketing",
@@ -119,7 +119,7 @@ const CnaSchools = () => {
     <div className="min-h-screen">
       <Seo
         title="CNA School Software | GO ACADEMIX"
-        description="Fill your CNA classes and move beyond spreadsheets with GO ACADEMIX: a connected school platform, optional CNA course content, and growth marketing from GROW ACADEMIX."
+        description="Fill your CNA classes and move beyond spreadsheets with GO ACADEMIX: a connected school software platform, optional CNA course content, and growth marketing from GROW ACADEMIX."
         path="/industries/cna-schools"
       />
       <Header />
@@ -192,7 +192,7 @@ const CnaSchools = () => {
               <div className="min-w-0">
                 <div className="flex flex-col items-start gap-3 mb-5">
                   <div className="shrink-0"><ServiceBooks filled={1} /></div>
-                  <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">The enrollment, compliance and learning management platform</h2>
+                  <h2 id="cna-platform-title" className="heading-xxl text-3xl lg:text-4xl min-w-0">The enrollment, compliance and learning management software platform</h2>
                 </div>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">
                   Live today: enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program. One connected place to run your CNA school—from the first application to program completion.
@@ -206,7 +206,7 @@ const CnaSchools = () => {
                   ))}
                 </ul>
                 <Button asChild variant="outline" className="rounded-full h-auto min-h-11 py-3 whitespace-normal text-center">
-                  <a href="#cna-workflows">Explore the platform<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></a>
+                  <a href="#cna-workflows">Explore the software platform<ArrowRight className="ml-2 w-4 h-4" aria-hidden="true" /></a>
                 </Button>
               </div>
               <div className="min-w-0 rounded-2xl border border-border bg-card overflow-hidden shadow-sm">

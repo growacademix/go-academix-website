@@ -8,7 +8,7 @@ const Leadership = () => {
     <div className="min-h-screen">
       <Seo
         title="Our Team | GO ACADEMIX"
-        description="Meet the school owners and operators building GO ACADEMIX, the all-in-one platform for Healthcare certificate schools."
+        description="Meet the school owners and operators building GO ACADEMIX, the all-in-one software platform for Healthcare certificate schools."
         path="/team"
       />
       <Header />

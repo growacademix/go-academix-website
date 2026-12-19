@@ -66,7 +66,7 @@ export const Solution = () => {
           </h2>
 
           <p className="text-lg text-muted-foreground">
-            Live today: enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program. These are real screens from GO ACADEMIX—the same platform our school and Inspire CNA use every day.
+            Live today: enrollment, payments, sponsors, grades, attendance, program requirements tracking, learning management, and custom enrollment forms per program. These are real screens from GO ACADEMIX—the same software platform our school and Inspire CNA use every day.
           </p>
         </div>
 

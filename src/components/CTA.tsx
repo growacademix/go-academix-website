@@ -13,7 +13,7 @@ export const CTA = () => {
                 Let's see if GO ACADEMIX is right for your school.
               </h2>
               <p className="text-lg text-primary-foreground/90 mb-10 max-w-2xl mx-auto">
-                Grab 30 minutes with us. We'll show you the platform, ask about how your school runs today, and be honest about whether we're a fit. No pressure, no follow-up spam.
+                Grab 30 minutes with us. We'll show you the software platform, ask about how your school runs today, and be honest about whether we're a fit. No pressure, no follow-up spam.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
