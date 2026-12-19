@@ -103,7 +103,6 @@ export const Solution = () => {
           </div>
 
           <div className="mt-8 text-center max-w-2xl mx-auto">
-            <span className="mono-num text-muted-foreground">/ {String(active + 1).padStart(2, "0")}</span>
             <h3 className="font-semibold text-xl mt-2 mb-2 tracking-tight">{shots[active].title}</h3>
             <p className="text-muted-foreground">{shots[active].caption}</p>
           </div>

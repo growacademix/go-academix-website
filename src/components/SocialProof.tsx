@@ -4,14 +4,14 @@ import inspireLogo from "@/assets/inspire-cna-logo.webp.asset.json";
 import logo from "@/assets/go-academix-icon-color.png.asset.json";
 
 const stats = [
-  { label: "STUDENTS TRAINED · PER YEAR", value: "4,000+", description: "at Allied Health Career Training, our own school" },
-  { label: "ADMIN BURDEN VS LEGACY", value: "−34%", description: "time redirected back to students and growth" },
-  { label: "PARTNER SCHOOLS LIVE", value: "2", description: "shaping the product in real classrooms" },
+  { label: "Students trained per year", value: "4,000+", description: "at Allied Health Career Training, our own school" },
+  { label: "Admin burden vs. legacy systems", value: "−34%", description: "time redirected back to students and growth" },
+  { label: "Partner schools live", value: "2", description: "shaping the product in real classrooms" },
 ];
 
 const customerLogos = [
-  { src: ahctLogo.url, alt: "Allied Health Career Training", href: "https://alliedhealthcareertraining.com", caption: "ALLIED HEALTH CAREER TRAINING" },
-  { src: inspireLogo.url, alt: "Inspire CNA School", href: "https://inspirecnaschool.com", caption: "INSPIRE CNA SCHOOL · DENVER" },
+  { src: ahctLogo.url, alt: "Allied Health Career Training", href: "https://alliedhealthcareertraining.com", caption: "Allied Health Career Training" },
+  { src: inspireLogo.url, alt: "Inspire CNA School", href: "https://inspirecnaschool.com", caption: "Inspire CNA School · Denver" },
 ];
 
 export const SocialProof = () => {
@@ -38,7 +38,7 @@ export const SocialProof = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
             {stats.map((stat) => (
               <div key={stat.label} className="bg-card rounded-2xl border border-border p-7">
-                <p className="mono-label mb-3">/ {stat.label}</p>
+                <p className="text-sm font-medium text-muted-foreground mb-3">{stat.label}</p>
                 <p className="text-4xl lg:text-5xl font-bold text-foreground mb-2 tracking-tight">{stat.value}</p>
                 <p className="text-sm text-muted-foreground">{stat.description}</p>
               </div>
@@ -60,13 +60,12 @@ export const SocialProof = () => {
                 </div>
                 <div>
                   <p className="font-semibold text-foreground">Connor & Jocelyn</p>
-                  <p className="mono-label">/ GO ACADEMIX FOUNDERS</p>
+                  <p className="text-sm text-muted-foreground">GO ACADEMIX founders</p>
                 </div>
               </div>
             </div>
 
             <div className="lg:col-span-2 flex flex-col gap-4">
-              <div className="mono-label px-1">/ Built &amp; used by</div>
               {customerLogos.map((c) => (
                 <a
                   key={c.alt}
@@ -81,7 +80,7 @@ export const SocialProof = () => {
                     className="h-14 md:h-16 w-auto object-contain grayscale group-hover:grayscale-0 transition-all duration-200 mb-3"
                     loading="lazy"
                   />
-                  <p className="mono-label text-center">/ {c.caption}</p>
+                  <p className="text-sm text-muted-foreground text-center">{c.caption}</p>
                 </a>
               ))}
             </div>

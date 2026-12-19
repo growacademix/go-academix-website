@@ -57,8 +57,8 @@ export const Hero = () => {
                 playsInline
                 className="w-full h-full object-cover"
               />
-              <div className="absolute bottom-3 left-4 mono-label text-white/70">
-                / 90-sec product tour
+              <div className="absolute bottom-3 left-4 text-sm text-white/70">
+                90-sec product tour
               </div>
             </div>
           </div>

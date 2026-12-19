@@ -58,7 +58,7 @@ export const CostComparison = () => {
         {/* Today */}
         <div className="bg-[hsl(48,33%,97%)] rounded-2xl border border-border p-7 flex flex-col shadow-sm">
           <div className="mb-6">
-            <div className="mono-label mb-2">/ Today &nbsp;·&nbsp; fragmented_tools</div>
+            <p className="text-sm font-medium text-muted-foreground mb-2">Your current tools</p>
             <h4 className="text-2xl font-semibold tracking-tight">
               You run <span className="text-primary">{activeCount}</span> separate systems
             </h4>
@@ -96,7 +96,6 @@ export const CostComparison = () => {
 
           <div className="mt-6 pt-6 border-t border-border flex items-end justify-between">
             <div>
-              <div className="mono-label">/ Systems_count</div>
               <div className="text-xs text-muted-foreground mt-1">Multiple logins, vendors, and data handoffs</div>
             </div>
             <div className="text-4xl lg:text-5xl font-bold tabular-nums tracking-tight">
@@ -109,7 +108,7 @@ export const CostComparison = () => {
         {/* GO ACADEMIX */}
         <div className="bg-primary/[0.08] rounded-2xl border border-primary/30 p-7 flex flex-col shadow-sm shadow-primary/5">
           <div className="mb-6">
-            <div className="mono-label text-primary mb-2">/ Go_academix &nbsp;·&nbsp; one_platform</div>
+            <p className="text-sm font-medium text-primary mb-2">GO ACADEMIX</p>
             <h4 className="text-2xl font-semibold tracking-tight">One platform, one student record</h4>
             <p className="text-sm text-muted-foreground mt-1">Live today, connected from enrollment to program completion.</p>
           </div>
@@ -127,7 +126,6 @@ export const CostComparison = () => {
 
           <div className="mt-6 pt-6 border-t border-primary/30 flex items-end justify-between">
             <div>
-              <div className="mono-label">/ Result</div>
               <div className="text-xs text-muted-foreground mt-1">One login, one invoice, one source of truth</div>
             </div>
             <div className="text-4xl lg:text-5xl font-bold text-primary tabular-nums tracking-tight">
@@ -141,7 +139,6 @@ export const CostComparison = () => {
       {/* Consolidation summary */}
       <div className="mt-5 rounded-2xl p-8 surface-gradient-ink flex flex-col md:flex-row md:items-center md:justify-between gap-5 shadow-lg shadow-foreground/5">
         <div className="md:max-w-xl">
-          <div className="mono-label text-white/70 mb-2">/ The_real_value</div>
           <div className="text-xl lg:text-2xl font-semibold leading-snug tracking-tight">
             Replace {activeCount} disconnected tools with one platform so your team can focus on students, not software.
           </div>

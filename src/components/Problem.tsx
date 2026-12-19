@@ -54,7 +54,6 @@ export const Problem = () => {
                   <div className="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-primary/10 border border-primary/20">
                     <Icon className="w-5 h-5 text-primary" />
                   </div>
-                  <span className="mono-num">/ {String(i + 1).padStart(2, "0")}</span>
                 </div>
                 <h3 className="text-xl lg:text-2xl font-semibold mb-3 tracking-tight">{p.title}</h3>
                 <p className="text-muted-foreground leading-relaxed">{p.body}</p>

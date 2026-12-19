@@ -67,7 +67,7 @@ export const LeadershipTeam = () => {
                   <h3 className="text-xl font-semibold text-foreground">
                     {leader.name}
                   </h3>
-                  <p className="mono-label mt-1">/ {leader.role}</p>
+                  <p className="text-sm text-muted-foreground mt-1">{leader.role}</p>
                   <a
                     href={leader.linkedIn}
                     target="_blank"
